@@ -1,0 +1,11 @@
+node_modules
+dist
+dev-dist
+sources
+*.log
+.DS_Store
+.env*
+
+# Local only: tool config and research notes about the maintainer's own setup
+.claude/
+docs/research/

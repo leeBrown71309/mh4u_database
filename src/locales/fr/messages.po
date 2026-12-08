@@ -1,0 +1,1622 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-08 15:31+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: fr\n"
+
+#. placeholder {0}: progress.failed
+#: src/features/settings/SettingsPage.tsx:138
+msgid "{0} icons failed. Check your connection and try again."
+msgstr "{0} icônes ont échoué. Vérifiez votre connexion et réessayez."
+
+#. placeholder {0}: formatNumber(cached, i18n.locale)
+#: src/features/settings/SettingsPage.tsx:116
+msgid "{0} icons saved on this device"
+msgstr "{0} icônes enregistrées sur cet appareil"
+
+#. placeholder {0}: quest.timeLimit
+#: src/features/quests/QuestDetailPage.tsx:68
+msgid "{0} min"
+msgstr "{0} min"
+
+#. placeholder {0}: melody.duration
+#: src/features/village/HornPage.tsx:19
+msgid "{0} s"
+msgstr "{0} s"
+
+#: src/components/Badges.tsx:93
+#: src/components/Badges.tsx:93
+msgid "{count} slots"
+msgstr "{count} emplacements"
+
+#: src/components/Badges.tsx:43
+msgid "{stars} stars"
+msgstr "{stars} étoiles"
+
+#: src/features/monsters/MonsterWeaknesses.tsx:50
+msgid "{value} out of 3"
+msgstr "{value} sur 3"
+
+#: src/components/Badges.tsx:25
+msgid "{value} stars"
+msgstr "{value} étoiles"
+
+#: src/features/settings/SettingsPage.tsx:156
+msgid "About and credits"
+msgstr "À propos et crédits"
+
+#: src/features/skills/SkillDetailPage.tsx:50
+msgid "Activated skills"
+msgstr "Talents activés"
+
+#: src/features/settings/SettingsPage.tsx:57
+msgid "Add the app to your home screen or desktop: it opens full screen and works offline."
+msgstr "Ajoutez l'application à votre écran d'accueil ou à votre bureau : elle s'ouvre en plein écran et fonctionne hors ligne."
+
+#: src/features/weapons/WeaponDetailPage.tsx:161
+msgid "Affinity"
+msgstr "Affinité"
+
+#: src/features/items/ItemDetailPage.tsx:136
+msgid "after"
+msgstr "après"
+
+#: src/features/armor/ArmorListPage.tsx:113
+#: src/features/decorations/DecorationListPage.tsx:76
+#: src/features/monsters/MonsterListPage.tsx:53
+#: src/features/quests/QuestListPage.tsx:89
+#: src/features/search/kinds.ts:17
+#: src/features/skills/SkillDetailPage.tsx:96
+msgid "All"
+msgstr "Tout"
+
+#: src/features/village/CanteenPage.tsx:35
+msgid "All bonuses"
+msgstr "Tous les bonus"
+
+#: src/app/RootLayout.tsx:118
+#: src/app/RootLayout.tsx:134
+msgid "All sections"
+msgstr "Toutes les rubriques"
+
+#: src/features/armor/ArmorListPage.tsx:89
+msgid "All slots"
+msgstr "Toutes les pièces"
+
+#: src/features/items/ItemListPage.tsx:83
+msgid "All types"
+msgstr "Tous les types"
+
+#: src/features/weapons/WeaponDetailPage.tsx:73
+#: src/i18n/labels.ts:12
+msgid "Ammo"
+msgstr "Munitions"
+
+#: src/i18n/labels.ts:141
+msgid "Amphibian"
+msgstr "Amphibien"
+
+#: src/i18n/labels.ts:70
+msgid "Any"
+msgstr "Tous"
+
+#: src/features/weapons/WeaponListPage.tsx:114
+msgid "Any element"
+msgstr "Tout élément"
+
+#: src/features/armor/ArmorListPage.tsx:103
+msgid "Any rarity"
+msgstr "Toute rareté"
+
+#: src/features/weapons/WeaponDetailPage.tsx:53
+msgid "Arc shot"
+msgstr "Tir en arc"
+
+#: src/i18n/labels.ts:217
+msgid "Area {number}"
+msgstr "Zone {number}"
+
+#: src/i18n/labels.ts:77
+msgid "Arena"
+msgstr "Arène"
+
+#: src/app/navigation.ts:39
+#: src/features/armor/ArmorListPage.tsx:57
+#: src/features/armor/ArmorListPage.tsx:76
+#: src/features/items/ItemDetailPage.tsx:194
+#: src/features/search/kinds.ts:9
+#: src/features/search/kinds.ts:22
+#: src/features/skills/SkillDetailPage.tsx:88
+msgid "Armor"
+msgstr "Armures"
+
+#: src/i18n/labels.ts:56
+msgid "Arms"
+msgstr "Bras"
+
+#: src/features/weapons/WeaponDetailPage.tsx:160
+msgid "Attack"
+msgstr "Attaque"
+
+#: src/i18n/labels.ts:183
+msgid "Attack up"
+msgstr "Attaque +"
+
+#: src/i18n/labels.ts:167
+msgid "Average"
+msgstr "Moyen"
+
+#: src/i18n/labels.ts:13
+msgid "Bait"
+msgstr "Appât"
+
+#: src/i18n/labels.ts:136
+msgid "Bird Wyvern"
+msgstr "Wyverne-oiseau"
+
+#: src/features/armor/ArmorListPage.tsx:114
+#: src/features/skills/SkillDetailPage.tsx:97
+#: src/i18n/labels.ts:62
+msgid "Blademaster"
+msgstr "Manieur de lame"
+
+#: src/i18n/labels.ts:101
+#: src/i18n/labels.ts:110
+msgid "Blast"
+msgstr "Explosion"
+
+#: src/features/village/HornNotes.tsx:21
+msgid "Blue"
+msgstr "Bleu"
+
+#: src/i18n/labels.ts:14
+msgid "Bone"
+msgstr "Os"
+
+#: src/i18n/labels.ts:15
+msgid "Book"
+msgstr "Livre"
+
+#: src/i18n/labels.ts:64
+msgid "Both"
+msgstr "Les deux"
+
+#: src/i18n/labels.ts:50
+msgid "Bow"
+msgstr "Arc"
+
+#: src/i18n/labels.ts:142
+msgid "Brute Wyvern"
+msgstr "Wyverne brute"
+
+#: src/i18n/labels.ts:16
+msgid "Bug"
+msgstr "Insecte"
+
+#: src/i18n/labels.ts:124
+msgid "Bug catching"
+msgstr "Capture d'insectes"
+
+#: src/features/items/ItemDetailPage.tsx:82
+msgid "Buy price"
+msgstr "Prix d'achat"
+
+#: src/i18n/labels.ts:218
+msgid "Camp"
+msgstr "Camp"
+
+#: src/app/navigation.ts:45
+#: src/features/village/CanteenPage.tsx:18
+#: src/features/village/CanteenPage.tsx:26
+msgid "Canteen"
+msgstr "Cantine"
+
+#: src/i18n/labels.ts:144
+msgid "Carapaceon"
+msgstr "Carapaceon"
+
+#: src/i18n/labels.ts:74
+msgid "Caravan"
+msgstr "Caravane"
+
+#: src/features/items/ItemDetailPage.tsx:83
+msgid "Carry limit"
+msgstr "Limite de transport"
+
+#: src/i18n/labels.ts:46
+msgid "Charge Blade"
+msgstr "Volto-hache"
+
+#: src/features/weapons/WeaponDetailPage.tsx:51
+msgid "Charge levels"
+msgstr "Niveaux de charge"
+
+#: src/i18n/labels.ts:118
+msgid "Charged"
+msgstr "Chargé"
+
+#: src/app/RouteError.tsx:21
+msgid "Check your connection, then reload. If the app was just updated, reloading fetches the new version."
+msgstr "Vérifiez votre connexion, puis rechargez. Si l'application vient d'être mise à jour, le rechargement récupère la nouvelle version."
+
+#: src/i18n/labels.ts:55
+msgid "Chest"
+msgstr "Torse"
+
+#: src/features/install/InstallPrompt.tsx:24
+msgid "Choose <0/> Add to Home Screen"
+msgstr "Choisissez <0/> Sur l'écran d'accueil"
+
+#: src/components/Controls.tsx:31
+#: src/features/home/HomePage.tsx:58
+#: src/features/search/SearchPalette.tsx:137
+msgid "Clear"
+msgstr "Effacer"
+
+#: src/features/settings/SettingsPage.tsx:205
+msgid "Clear history"
+msgstr "Effacer l'historique"
+
+#: src/app/RootLayout.tsx:139
+#: src/components/ImageViewer.tsx:238
+#: src/features/install/InstallPrompt.tsx:98
+msgid "Close"
+msgstr "Fermer"
+
+#: src/features/search/SearchPalette.tsx:116
+msgid "Close search"
+msgstr "Fermer la recherche"
+
+#: src/i18n/labels.ts:18
+msgid "Coating"
+msgstr "Enduit"
+
+#: src/features/weapons/WeaponDetailPage.tsx:52
+msgid "Coatings"
+msgstr "Enduits"
+
+#: src/i18n/labels.ts:17
+msgid "Coin / Ticket"
+msgstr "Pièce / Ticket"
+
+#: src/app/navigation.ts:37
+#: src/features/items/CombinationsPage.tsx:18
+#: src/features/items/CombinationsPage.tsx:36
+msgid "Combinations"
+msgstr "Combinaisons"
+
+#: src/features/items/ItemDetailPage.tsx:95
+#: src/features/items/ItemDetailPage.tsx:158
+msgid "Combines into"
+msgstr "Sert à combiner"
+
+#: src/features/items/ItemDetailPage.tsx:93
+#: src/features/items/ItemDetailPage.tsx:117
+msgid "Combining"
+msgstr "Combinaison"
+
+#: src/i18n/labels.ts:19
+msgid "Commodity"
+msgstr "Produit"
+
+#: src/i18n/labels.ts:20
+msgid "Consumable"
+msgstr "Consommable"
+
+#: src/features/items/ItemDetailPage.tsx:96
+#: src/features/items/ItemDetailPage.tsx:167
+msgid "Crafting"
+msgstr "Fabrication"
+
+#: src/features/monsters/MonsterHitzones.tsx:38
+msgid "Cut"
+msgstr "Tranchant"
+
+#: src/features/village/HornNotes.tsx:23
+msgid "Cyan"
+msgstr "Cyan"
+
+#: src/i18n/labels.ts:190
+msgid "Daily skill"
+msgstr "Talent du jour"
+
+#: src/i18n/labels.ts:181
+msgid "Dairy"
+msgstr "Laitage"
+
+#: src/features/monsters/MonsterDetailPage.tsx:67
+msgid "Damage"
+msgstr "Dégâts"
+
+#: src/features/monsters/MonsterDetailPage.tsx:108
+msgid "Danger"
+msgstr "Danger"
+
+#. placeholder {0}: monster.danger
+#: src/features/monsters/MonsterDetailPage.tsx:109
+msgid "Danger {0}"
+msgstr "Danger {0}"
+
+#: src/features/settings/SettingsPage.tsx:44
+msgid "Dark"
+msgstr "Sombre"
+
+#: src/features/settings/SettingsPage.tsx:110
+msgid "Data is always available offline. Icons are saved as you browse; download them all (about 3 MB) to see every icon without a connection."
+msgstr "Les données sont toujours disponibles hors ligne. Les icônes sont enregistrées au fil de la navigation ; téléchargez-les toutes (environ 3 Mo) pour les voir sans connexion."
+
+#: src/features/search/kinds.ts:10
+#: src/i18n/labels.ts:21
+msgid "Decoration"
+msgstr "Joyau"
+
+#: src/app/navigation.ts:40
+#: src/features/decorations/DecorationListPage.tsx:48
+#: src/features/decorations/DecorationListPage.tsx:64
+#: src/features/items/ItemDetailPage.tsx:208
+#: src/features/search/kinds.ts:23
+#: src/features/skills/SkillDetailPage.tsx:75
+msgid "Decorations"
+msgstr "Joyaux"
+
+#: src/features/armor/ArmorDetailPage.tsx:44
+msgid "Defense"
+msgstr "Défense"
+
+#: src/features/weapons/WeaponDetailPage.tsx:164
+msgid "Defense bonus"
+msgstr "Bonus de défense"
+
+#: src/i18n/labels.ts:184
+msgid "Defense up"
+msgstr "Défense +"
+
+#: src/i18n/labels.ts:150
+msgid "Demi Elder"
+msgstr "Semi-ancien"
+
+#: src/features/weapons/WeaponDetailPage.tsx:56
+msgid "Deviation"
+msgstr "Déviation"
+
+#: src/features/settings/SettingsPage.tsx:130
+msgid "Download all icons"
+msgstr "Tout télécharger"
+
+#: src/features/settings/SettingsPage.tsx:130
+msgid "Downloading {percent}%"
+msgstr "Téléchargement {percent} %"
+
+#: src/features/monsters/MonsterHitzones.tsx:32
+#: src/i18n/labels.ts:97
+msgid "Dragon"
+msgstr "Dragon"
+
+#: src/i18n/labels.ts:161
+msgid "Dragon phial"
+msgstr "Fiole draconique"
+
+#: src/i18n/labels.ts:189
+msgid "Dragon res. up"
+msgstr "Rés. dragon +"
+
+#: src/i18n/labels.ts:182
+msgid "Drink"
+msgstr "Boisson"
+
+#: src/i18n/labels.ts:40
+msgid "Dual Blades"
+msgstr "Lames doubles"
+
+#: src/features/monsters/MonsterWeaknesses.tsx:23
+msgid "Dung Bomb"
+msgstr "Bombe de bouse"
+
+#: src/features/monsters/MonsterDetailPage.tsx:66
+msgid "Duration"
+msgstr "Durée"
+
+#: src/i18n/labels.ts:137
+msgid "Elder Dragon"
+msgstr "Dragon ancien"
+
+#: src/features/weapons/WeaponDetailPage.tsx:162
+#: src/features/weapons/WeaponListPage.tsx:110
+msgid "Element"
+msgstr "Élément"
+
+#: src/i18n/labels.ts:156
+msgid "Element phial"
+msgstr "Fiole élémentaire"
+
+#: src/features/locations/LocationDetailPage.tsx:129
+msgid "Enlarge"
+msgstr "Agrandir"
+
+#: src/features/locations/LocationDetailPage.tsx:119
+msgid "Enlarge the map"
+msgstr "Agrandir la carte"
+
+#: src/i18n/labels.ts:117
+msgid "Enraged"
+msgstr "Enragé"
+
+#: src/app/navigation.ts:52
+msgid "Equipment"
+msgstr "Équipement"
+
+#: src/i18n/labels.ts:76
+msgid "Event"
+msgstr "Événement"
+
+#: src/i18n/labels.ts:109
+msgid "Exhaust"
+msgstr "Épuisement"
+
+#: src/i18n/labels.ts:160
+msgid "Exhaust phial"
+msgstr "Fiole d'épuisement"
+
+#: src/i18n/labels.ts:138
+msgid "Fanged Beast"
+msgstr "Bête à crocs"
+
+#: src/i18n/labels.ts:146
+msgid "Fanged Wyvern"
+msgstr "Wyverne à crocs"
+
+#: src/i18n/labels.ts:166
+msgid "Fast"
+msgstr "Rapide"
+
+#: src/i18n/labels.ts:165
+msgid "Fastest"
+msgstr "Très rapide"
+
+#: src/features/quests/QuestDetailPage.tsx:70
+msgid "Fee"
+msgstr "Frais"
+
+#: src/features/village/CanteenPage.tsx:60
+msgid "Felyne skills"
+msgstr "Talents de Félyne"
+
+#: src/i18n/labels.ts:69
+msgid "Female"
+msgstr "Femme"
+
+#: src/features/weapons/WeaponListPage.tsx:123
+msgid "Filter by name"
+msgstr "Filtrer par nom"
+
+#: src/features/items/ItemListPage.tsx:76
+#: src/features/village/TradesPage.tsx:63
+msgid "Filter items"
+msgstr "Filtrer les objets"
+
+#: src/features/monsters/MonsterListPage.tsx:44
+msgid "Filter monsters"
+msgstr "Filtrer les monstres"
+
+#: src/features/weapons/WeaponDetailPage.tsx:181
+msgid "Final upgrade"
+msgstr "Amélioration finale"
+
+#: src/features/weapons/WeaponListPage.tsx:126
+msgid "Final upgrades only"
+msgstr "Améliorations finales seulement"
+
+#: src/features/monsters/MonsterHitzones.tsx:32
+#: src/i18n/labels.ts:93
+msgid "Fire"
+msgstr "Feu"
+
+#: src/i18n/labels.ts:185
+msgid "Fire res. up"
+msgstr "Rés. feu +"
+
+#: src/features/monsters/MonsterDetailPage.tsx:63
+msgid "First"
+msgstr "Seuil initial"
+
+#: src/i18n/labels.ts:22
+#: src/i18n/labels.ts:178
+msgid "Fish"
+msgstr "Poisson"
+
+#: src/i18n/labels.ts:122
+msgid "Fishing"
+msgstr "Pêche"
+
+#: src/components/ImageViewer.tsx:254
+msgid "Fit to screen"
+msgstr "Ajuster à l'écran"
+
+#: src/features/monsters/MonsterWeaknesses.tsx:23
+msgid "Flash Bomb"
+msgstr "Bombe flash"
+
+#: src/i18n/labels.ts:135
+msgid "Flying Wyvern"
+msgstr "Wyverne volante"
+
+#: src/features/items/ItemDetailPage.tsx:182
+#: src/features/weapons/WeaponDetailPage.tsx:197
+msgid "Forge"
+msgstr "Forger"
+
+#: src/features/weapons/WeaponDetailPage.tsx:165
+msgid "Forge cost"
+msgstr "Coût de forge"
+
+#: src/features/settings/SettingsPage.tsx:175
+msgid "French quest names and objectives."
+msgstr "Noms et objectifs des quêtes en français."
+
+#: src/i18n/labels.ts:176
+msgid "Fry"
+msgstr "Friture"
+
+#: src/i18n/labels.ts:89
+msgid "G Rank"
+msgstr "Rang G"
+
+#: src/features/settings/SettingsPage.tsx:167
+msgid "Game data and icons."
+msgstr "Données du jeu et icônes."
+
+#: src/features/settings/SettingsPage.tsx:193
+msgid "Game names follow the official French and English versions."
+msgstr "Les noms suivent les versions officielles françaises et anglaises du jeu."
+
+#: src/features/items/ItemDetailPage.tsx:91
+#: src/features/items/ItemDetailPage.tsx:107
+#: src/features/locations/LocationDetailPage.tsx:148
+#: src/i18n/labels.ts:123
+msgid "Gathering"
+msgstr "Récolte"
+
+#: src/features/install/InstallPrompt.tsx:113
+msgid "Got it"
+msgstr "Compris"
+
+#: src/i18n/labels.ts:179
+msgid "Grain"
+msgstr "Céréale"
+
+#: src/i18n/labels.ts:37
+msgid "Great Sword"
+msgstr "Grande épée"
+
+#: src/features/village/HornNotes.tsx:22
+msgid "Green"
+msgstr "Vert"
+
+#: src/i18n/labels.ts:75
+msgid "Guild"
+msgstr "Guilde"
+
+#: src/i18n/labels.ts:44
+msgid "Gunlance"
+msgstr "Lancecanon"
+
+#: src/features/armor/ArmorListPage.tsx:115
+#: src/features/skills/SkillDetailPage.tsx:98
+#: src/i18n/labels.ts:63
+msgid "Gunner"
+msgstr "Artilleur"
+
+#: src/features/monsters/MonsterDetailPage.tsx:128
+#: src/features/monsters/MonsterDetailPage.tsx:150
+msgid "Habitats"
+msgstr "Habitats"
+
+#: src/i18n/labels.ts:41
+msgid "Hammer"
+msgstr "Marteau"
+
+#: src/i18n/labels.ts:54
+msgid "Head"
+msgstr "Tête"
+
+#: src/i18n/labels.ts:49
+msgid "Heavy Bowgun"
+msgstr "Fusarbalète lourd"
+
+#: src/i18n/labels.ts:139
+msgid "Herbivore"
+msgstr "Herbivore"
+
+#: src/i18n/labels.ts:88
+msgid "High Rank"
+msgstr "Rang supérieur"
+
+#: src/features/monsters/MonsterHitzones.tsx:35
+msgid "Hitzone values"
+msgstr "Valeurs des zones de dégâts"
+
+#: src/features/monsters/MonsterDetailPage.tsx:127
+#: src/features/monsters/MonsterDetailPage.tsx:145
+msgid "Hitzones"
+msgstr "Zones de dégâts"
+
+#: src/app/navigation.ts:32
+#: src/app/NotFoundPage.tsx:25
+msgid "Home"
+msgstr "Accueil"
+
+#: src/app/navigation.ts:44
+#: src/features/village/HornPage.tsx:32
+#: src/features/village/HornPage.tsx:40
+msgid "Horn melodies"
+msgstr "Mélodies de corne"
+
+#: src/features/items/ItemDetailPage.tsx:100
+msgid "How to get it"
+msgstr "Comment l'obtenir"
+
+#: src/features/quests/QuestDetailPage.tsx:71
+msgid "HR points"
+msgstr "Points de RC"
+
+#: src/features/quests/QuestListPage.tsx:68
+msgid "Hub"
+msgstr "Comptoir"
+
+#: src/app/navigation.ts:50
+msgid "Hunt"
+msgstr "Chasse"
+
+#: src/features/armor/ArmorListPage.tsx:109
+#: src/features/skills/SkillDetailPage.tsx:92
+msgid "Hunter type"
+msgstr "Type de chasseur"
+
+#: src/features/quests/QuestDetailPage.tsx:74
+msgid "Hunters"
+msgstr "Chasseurs"
+
+#: src/i18n/labels.ts:42
+msgid "Hunting Horn"
+msgstr "Corne de chasse"
+
+#: src/features/monsters/MonsterHitzones.tsx:32
+#: src/i18n/labels.ts:96
+msgid "Ice"
+msgstr "Glace"
+
+#: src/i18n/labels.ts:188
+msgid "Ice res. up"
+msgstr "Rés. glace +"
+
+#: src/features/monsters/MonsterHitzones.tsx:39
+msgid "Impact"
+msgstr "Impact"
+
+#: src/i18n/labels.ts:157
+msgid "Impact phial"
+msgstr "Fiole d'impact"
+
+#: src/features/monsters/MonsterDetailPage.tsx:64
+msgid "Increase"
+msgstr "Hausse"
+
+#: src/features/monsters/MonsterDetailPage.tsx:117
+msgid "Inflicts"
+msgstr "Inflige"
+
+#: src/i18n/labels.ts:47
+msgid "Insect Glaive"
+msgstr "Insectoglaive"
+
+#: src/features/install/InstallPrompt.tsx:49
+msgid "Install"
+msgstr "Installer"
+
+#: src/features/install/InstallPrompt.tsx:89
+msgid "Install MH4U Database"
+msgstr "Installer MH4U Database"
+
+#: src/features/settings/SettingsPage.tsx:62
+msgid "Install the app"
+msgstr "Installer l'application"
+
+#: src/features/settings/SettingsPage.tsx:68
+msgid "Installed"
+msgstr "Installée"
+
+#: src/features/search/kinds.ts:7
+msgid "Item"
+msgstr "Objet"
+
+#: src/features/items/ItemListPage.tsx:80
+msgid "Item type"
+msgstr "Type d'objet"
+
+#: src/app/navigation.ts:36
+#: src/features/items/ItemListPage.tsx:50
+#: src/features/items/ItemListPage.tsx:71
+#: src/features/search/kinds.ts:19
+msgid "Items"
+msgstr "Objets"
+
+#: src/i18n/labels.ts:111
+msgid "Jump"
+msgstr "Saut"
+
+#: src/features/quests/QuestRow.tsx:32
+#: src/i18n/labels.ts:81
+msgid "Key"
+msgstr "Clé"
+
+#: src/features/quests/QuestListPage.tsx:95
+msgid "Key and urgent only"
+msgstr "Clés et urgentes seulement"
+
+#: src/features/quests/QuestDetailPage.tsx:86
+msgid "Key quest"
+msgstr "Quête clé"
+
+#: src/i18n/labels.ts:43
+msgid "Lance"
+msgstr "Lance"
+
+#: src/app/LanguageSwitch.tsx:19
+#: src/features/settings/SettingsPage.tsx:193
+msgid "Language"
+msgstr "Langue"
+
+#: src/features/monsters/MonsterListPage.tsx:51
+msgid "Large"
+msgstr "Grands"
+
+#: src/features/monsters/MonsterDetailPage.tsx:105
+msgid "Large monster"
+msgstr "Grand monstre"
+
+#: src/features/install/InstallPrompt.tsx:123
+msgid "Later"
+msgstr "Plus tard"
+
+#: src/features/village/TradesPage.tsx:77
+msgid "Left: what you hand in. Right: what you receive."
+msgstr "À gauche : ce que vous donnez. À droite : ce que vous recevez."
+
+#: src/i18n/labels.ts:58
+msgid "Legs"
+msgstr "Jambes"
+
+#: src/i18n/labels.ts:143
+msgid "Leviathan"
+msgstr "Léviathan"
+
+#: src/features/settings/SettingsPage.tsx:43
+msgid "Light"
+msgstr "Clair"
+
+#: src/i18n/labels.ts:48
+msgid "Light Bowgun"
+msgstr "Fusarbalète léger"
+
+#: src/features/home/HomePage.tsx:138
+msgid "Loading"
+msgstr "Chargement"
+
+#: src/features/quests/QuestDetailPage.tsx:67
+#: src/features/search/kinds.ts:13
+msgid "Location"
+msgstr "Lieu"
+
+#: src/app/navigation.ts:43
+#: src/features/locations/LocationListPage.tsx:14
+#: src/features/locations/LocationListPage.tsx:16
+#: src/features/search/kinds.ts:25
+msgid "Locations"
+msgstr "Lieux"
+
+#: src/i18n/labels.ts:38
+msgid "Long Sword"
+msgstr "Épée longue"
+
+#: src/i18n/labels.ts:87
+msgid "Low Rank"
+msgstr "Rang inférieur"
+
+#: src/i18n/labels.ts:147
+msgid "Lynian"
+msgstr "Lynien"
+
+#: src/app/RootLayout.tsx:172
+msgid "Main"
+msgstr "Principal"
+
+#: src/features/quests/QuestDetailPage.tsx:97
+msgid "Main objective"
+msgstr "Objectif principal"
+
+#: src/i18n/labels.ts:129
+msgid "Main reward A"
+msgstr "Récompense principale A"
+
+#: src/i18n/labels.ts:130
+msgid "Main reward B"
+msgstr "Récompense principale B"
+
+#: src/i18n/labels.ts:68
+msgid "Male"
+msgstr "Homme"
+
+#. placeholder {0}: tr(location.name)
+#: src/features/locations/LocationDetailPage.tsx:123
+#: src/features/locations/LocationDetailPage.tsx:133
+msgid "Map of {0}"
+msgstr "Carte : {0}"
+
+#: src/features/weapons/WeaponDetailPage.tsx:80
+msgid "Marked with * in the source data"
+msgstr "Marqué d'un * dans les données sources"
+
+#: src/app/navigation.ts:51
+#: src/features/armor/ArmorDetailPage.tsx:78
+#: src/features/weapons/WeaponDetailPage.tsx:193
+msgid "Materials"
+msgstr "Matériaux"
+
+#: src/features/monsters/MonsterDetailPage.tsx:65
+msgid "Max"
+msgstr "Max"
+
+#: src/features/armor/ArmorDetailPage.tsx:45
+msgid "Max defense"
+msgstr "Défense max"
+
+#: src/features/village/CanteenPage.tsx:31
+msgid "Meal bonus"
+msgstr "Bonus du repas"
+
+#: src/features/monsters/MonsterWeaknesses.tsx:23
+#: src/i18n/labels.ts:24
+#: src/i18n/labels.ts:177
+msgid "Meat"
+msgstr "Viande"
+
+#: src/features/weapons/WeaponDetailPage.tsx:44
+msgid "Melodies"
+msgstr "Mélodies"
+
+#: src/features/village/HornPage.tsx:59
+msgid "Melody effects are only available in English in the sources."
+msgstr "Les effets des mélodies ne sont disponibles qu'en anglais dans les sources."
+
+#: src/i18n/labels.ts:125
+msgid "Mining"
+msgstr "Minage"
+
+#: src/features/search/kinds.ts:6
+msgid "Monster"
+msgstr "Monstre"
+
+#: src/i18n/labels.ts:23
+msgid "Monster part"
+msgstr "Partie de monstre"
+
+#: src/features/items/ItemDetailPage.tsx:102
+msgid "Monster rewards"
+msgstr "Récompenses de monstres"
+
+#: src/features/settings/SettingsPage.tsx:172
+msgid "Monster species, notes and danger."
+msgstr "Espèces, notes et niveau de danger des monstres."
+
+#: src/features/home/HomePage.tsx:38
+msgid "Monster, item, quest, weapon, skill..."
+msgstr "Monstre, objet, quête, arme, talent..."
+
+#: src/app/navigation.ts:35
+#: src/features/items/ItemDetailPage.tsx:90
+#: src/features/locations/LocationDetailPage.tsx:137
+#: src/features/monsters/MonsterListPage.tsx:25
+#: src/features/monsters/MonsterListPage.tsx:39
+#: src/features/quests/QuestDetailPage.tsx:115
+#: src/features/search/kinds.ts:18
+msgid "Monsters"
+msgstr "Monstres"
+
+#: src/features/home/HomePage.tsx:127
+msgid "Monsters, quests, items and gear of Monster Hunter 4 Ultimate, in French and English. Everything keeps working offline once loaded."
+msgstr "Monstres, quêtes, objets et équipement de Monster Hunter 4 Ultimate, en français et en anglais. Tout reste disponible hors ligne une fois chargé."
+
+#: src/app/RootLayout.tsx:197
+msgid "More"
+msgstr "Plus"
+
+#: src/i18n/labels.ts:112
+msgid "Mount"
+msgstr "Monte"
+
+#: src/features/monsters/MonsterDetailPage.tsx:41
+msgid "Moves to"
+msgstr "Se déplace en"
+
+#: src/features/quests/QuestListPage.tsx:64
+msgid "Name or goal, all hubs"
+msgstr "Nom ou objectif, tous comptoirs"
+
+#: src/features/armor/ArmorListPage.tsx:81
+#: src/features/decorations/DecorationListPage.tsx:69
+msgid "Name or skill"
+msgstr "Nom ou talent"
+
+#: src/i18n/labels.ts:25
+msgid "Nectar"
+msgstr "Nectar"
+
+#: src/features/weapons/WeaponStats.tsx:15
+msgid "Needs the Awaken skill"
+msgstr "Nécessite le talent Éveil"
+
+#: src/i18n/labels.ts:140
+msgid "Neopteron"
+msgstr "Néoptère"
+
+#: src/features/armor/ArmorListPage.tsx:123
+msgid "No armor matches this filter."
+msgstr "Aucune armure ne correspond à ce filtre."
+
+#: src/features/items/CombinationsPage.tsx:45
+msgid "No combination uses this item."
+msgstr "Aucune combinaison n'utilise cet objet."
+
+#: src/features/decorations/DecorationListPage.tsx:84
+msgid "No decoration matches this filter."
+msgstr "Aucun joyau ne correspond à ce filtre."
+
+#: src/features/quests/QuestDetailPage.tsx:88
+msgid "No French name in the sources"
+msgstr "Pas de nom français dans les sources"
+
+#: src/features/items/ItemListPage.tsx:89
+msgid "No item matches this filter."
+msgstr "Aucun objet ne correspond à ce filtre."
+
+#: src/features/monsters/MonsterListPage.tsx:60
+msgid "No monster matches this filter."
+msgstr "Aucun monstre ne correspond à ce filtre."
+
+#: src/features/quests/QuestListPage.tsx:103
+msgid "No quest matches this filter."
+msgstr "Aucune quête ne correspond à ce filtre."
+
+#: src/features/search/SearchPalette.tsx:185
+msgid "No result for \"{deferredQuery}\"."
+msgstr "Aucun résultat pour « {deferredQuery} »."
+
+#: src/features/monsters/MonsterRewards.tsx:66
+msgid "No reward recorded for this rank."
+msgstr "Aucune récompense enregistrée pour ce rang."
+
+#: src/features/skills/SkillListPage.tsx:71
+msgid "No skill matches this filter."
+msgstr "Aucun talent ne correspond à ce filtre."
+
+#: src/features/items/ItemDetailPage.tsx:247
+msgid "No source or use is recorded for this item."
+msgstr "Aucune source ni utilisation enregistrée pour cet objet."
+
+#: src/features/village/TradesPage.tsx:79
+msgid "No trade matches this filter."
+msgstr "Aucun échange ne correspond à ce filtre."
+
+#: src/features/weapons/WeaponListPage.tsx:132
+msgid "No weapon matches this filter."
+msgstr "Aucune arme ne correspond à ce filtre."
+
+#: src/i18n/labels.ts:83
+#: src/i18n/labels.ts:116
+msgid "Normal"
+msgstr "Normal"
+
+#: src/features/monsters/MonsterDetailPage.tsx:178
+#: src/features/weapons/WeaponDetailPage.tsx:40
+msgid "Notes"
+msgstr "Notes"
+
+#: src/features/village/HornPage.tsx:44
+#: src/features/village/HornPage.tsx:46
+msgid "Notes of your horn"
+msgstr "Notes de votre corne"
+
+#: src/app/NotFoundPage.tsx:11
+msgid "Nothing here"
+msgstr "Rien ici"
+
+#: src/features/settings/SettingsPage.tsx:107
+msgid "Offline images"
+msgstr "Images hors ligne"
+
+#: src/features/settings/SettingsPage.tsx:58
+msgid "On iPhone and iPad, install it from Safari's Share menu."
+msgstr "Sur iPhone et iPad, installez-la depuis le menu Partager de Safari."
+
+#: src/components/Detail.tsx:22
+msgid "On this page"
+msgstr "Sur cette page"
+
+#: src/features/install/InstallPrompt.tsx:92
+msgid "Open it from your home screen, full screen, even without a connection."
+msgstr "Ouvrez-la depuis votre écran d'accueil, en plein écran, même sans connexion."
+
+#. placeholder {0}: index + 1
+#: src/features/decorations/DecorationDetailPage.tsx:40
+msgid "Option {0}"
+msgstr "Option {0}"
+
+#: src/features/village/HornNotes.tsx:26
+msgid "Orange"
+msgstr "Orange"
+
+#: src/i18n/labels.ts:26
+msgid "Ore"
+msgstr "Minerai"
+
+#: src/i18n/labels.ts:27
+msgid "Other"
+msgstr "Autre"
+
+#: src/i18n/labels.ts:99
+#: src/i18n/labels.ts:107
+msgid "Paralysis"
+msgstr "Paralysie"
+
+#: src/i18n/labels.ts:159
+msgid "Paralysis phial"
+msgstr "Fiole paralysante"
+
+#: src/features/monsters/MonsterHitzones.tsx:37
+msgid "Part"
+msgstr "Partie"
+
+#: src/features/weapons/WeaponDetailPage.tsx:50
+msgid "Phial"
+msgstr "Fiole"
+
+#: src/i18n/labels.ts:148
+msgid "Piscine Wyvern"
+msgstr "Wyverne piscine"
+
+#: src/features/monsters/MonsterWeaknesses.tsx:23
+msgid "Pitfall Trap"
+msgstr "Piège-fosse"
+
+#: src/i18n/labels.ts:28
+msgid "Plant"
+msgstr "Plante"
+
+#: src/i18n/labels.ts:98
+#: src/i18n/labels.ts:105
+msgid "Poison"
+msgstr "Poison"
+
+#: src/i18n/labels.ts:158
+msgid "Poison phial"
+msgstr "Fiole de poison"
+
+#: src/i18n/labels.ts:155
+msgid "Power phial"
+msgstr "Fiole de puissance"
+
+#: src/features/armor/ArmorDetailPage.tsx:47
+msgid "Price"
+msgstr "Prix"
+
+#: src/features/weapons/WeaponDetailPage.tsx:61
+msgid "Properties"
+msgstr "Caractéristiques"
+
+#: src/features/village/HornNotes.tsx:25
+msgid "Purple"
+msgstr "Violet"
+
+#: src/features/search/kinds.ts:12
+msgid "Quest"
+msgstr "Quête"
+
+#: src/features/items/ItemDetailPage.tsx:92
+#: src/features/items/ItemDetailPage.tsx:112
+msgid "Quest rewards"
+msgstr "Récompenses de quête"
+
+#: src/app/navigation.ts:42
+#: src/features/monsters/MonsterDetailPage.tsx:129
+#: src/features/monsters/MonsterDetailPage.tsx:155
+#: src/features/quests/QuestListPage.tsx:36
+#: src/features/quests/QuestListPage.tsx:58
+#: src/features/search/kinds.ts:20
+msgid "Quests"
+msgstr "Quêtes"
+
+#: src/components/RankTabs.tsx:31
+msgid "Rank"
+msgstr "Rang"
+
+#: src/features/weapons/WeaponDetailPage.tsx:55
+msgid "Rapid fire"
+msgstr "Tir rapide"
+
+#: src/features/armor/ArmorListPage.tsx:99
+msgid "Rarity"
+msgstr "Rareté"
+
+#: src/components/Badges.tsx:12
+msgid "Rarity {rarity}"
+msgstr "Rareté {rarity}"
+
+#: src/features/armor/ArmorListPage.tsx:104
+msgid "Rarity {value}"
+msgstr "Rareté {value}"
+
+#: src/features/home/HomePage.tsx:55
+#: src/features/search/SearchPalette.tsx:166
+#: src/features/settings/SettingsPage.tsx:199
+msgid "Recently viewed"
+msgstr "Consultés récemment"
+
+#: src/features/decorations/DecorationDetailPage.tsx:36
+msgid "Recipe"
+msgstr "Recette"
+
+#: src/features/decorations/DecorationDetailPage.tsx:36
+msgid "Recipes"
+msgstr "Recettes"
+
+#: src/features/weapons/WeaponDetailPage.tsx:53
+msgid "Recoil"
+msgstr "Recul"
+
+#: src/features/village/HornNotes.tsx:20
+msgid "Red"
+msgstr "Rouge"
+
+#: src/app/RouteError.tsx:29
+#: src/features/weapons/WeaponDetailPage.tsx:54
+msgid "Reload"
+msgstr "Rechargement"
+
+#: src/features/armor/ArmorDetailPage.tsx:52
+msgid "Resistances"
+msgstr "Résistances"
+
+#: src/features/monsters/MonsterDetailPage.tsx:45
+msgid "Rests in"
+msgstr "Se repose en"
+
+#: src/features/items/CombinationsPage.tsx:40
+msgid "Result or ingredient"
+msgstr "Résultat ou ingrédient"
+
+#: src/features/quests/QuestDetailPage.tsx:69
+msgid "Reward"
+msgstr "Récompense"
+
+#: src/features/monsters/MonsterDetailPage.tsx:126
+#: src/features/monsters/MonsterDetailPage.tsx:140
+#: src/features/quests/QuestDetailPage.tsx:131
+msgid "Rewards"
+msgstr "Récompenses"
+
+#: src/i18n/labels.ts:29
+msgid "Sac / Fluid"
+msgstr "Poche / Fluide"
+
+#: src/i18n/labels.ts:173
+msgid "Sauté"
+msgstr "Sauté"
+
+#: src/i18n/labels.ts:30
+msgid "Scrap"
+msgstr "Débris"
+
+#: src/app/NotFoundPage.tsx:22
+#: src/app/RootLayout.tsx:41
+#: src/app/RootLayout.tsx:56
+msgid "Search"
+msgstr "Rechercher"
+
+#: src/features/search/SearchPalette.tsx:126
+msgid "Search monsters, items, quests, gear..."
+msgstr "Monstres, objets, quêtes, équipement..."
+
+#: src/features/search/SearchPalette.tsx:127
+msgid "Search the database"
+msgstr "Rechercher dans la base"
+
+#: src/i18n/labels.ts:219
+msgid "Secret area"
+msgstr "Zone secrète"
+
+#: src/features/items/ItemDetailPage.tsx:81
+msgid "Sell price"
+msgstr "Prix de vente"
+
+#: src/app/navigation.ts:33
+#: src/features/settings/SettingsPage.tsx:189
+#: src/features/settings/SettingsPage.tsx:192
+msgid "Settings"
+msgstr "Réglages"
+
+#: src/components/SharpnessBar.tsx:26
+#: src/components/SharpnessBar.tsx:34
+msgid "Sharpness"
+msgstr "Tranchant"
+
+#: src/components/SharpnessBar.tsx:38
+msgid "Sharpness +1"
+msgstr "Tranchant +1"
+
+#: src/features/weapons/WeaponDetailPage.tsx:49
+msgid "Shelling"
+msgstr "Type d'obus"
+
+#: src/features/monsters/MonsterWeaknesses.tsx:23
+msgid "Shock Trap"
+msgstr "Piège électrique"
+
+#: src/features/monsters/MonsterHitzones.tsx:40
+msgid "Shot"
+msgstr "Projectile"
+
+#: src/features/items/ItemDetailPage.tsx:56
+#: src/features/items/ItemSources.tsx:29
+#: src/features/items/ItemSources.tsx:69
+#: src/features/items/ItemSources.tsx:101
+#: src/features/skills/SkillDetailPage.tsx:107
+msgid "Show {hidden} more"
+msgstr "Afficher {hidden} de plus"
+
+#: src/features/monsters/MonsterListPage.tsx:47
+msgid "Size"
+msgstr "Taille"
+
+#: src/features/search/kinds.ts:11
+msgid "Skill"
+msgstr "Talent"
+
+#: src/features/skills/SkillListPage.tsx:66
+msgid "Skill tree or skill"
+msgstr "Arbre ou talent"
+
+#: src/app/navigation.ts:41
+#: src/features/armor/ArmorDetailPage.tsx:71
+#: src/features/decorations/DecorationDetailPage.tsx:30
+#: src/features/search/kinds.ts:24
+#: src/features/skills/SkillListPage.tsx:44
+#: src/features/skills/SkillListPage.tsx:62
+msgid "Skills"
+msgstr "Talents"
+
+#: src/app/RootLayout.tsx:229
+msgid "Skip to content"
+msgstr "Aller au contenu"
+
+#: src/i18n/labels.ts:100
+#: src/i18n/labels.ts:106
+msgid "Sleep"
+msgstr "Sommeil"
+
+#: src/features/armor/ArmorListPage.tsx:85
+msgid "Slot"
+msgstr "Emplacement"
+
+#: src/features/armor/ArmorDetailPage.tsx:46
+#: src/features/decorations/DecorationListPage.tsx:72
+#: src/features/weapons/WeaponDetailPage.tsx:163
+msgid "Slots"
+msgstr "Emplacements"
+
+#: src/features/decorations/DecorationDetailPage.tsx:28
+msgid "Slots used"
+msgstr "Emplacements requis"
+
+#: src/i18n/labels.ts:168
+msgid "Slow"
+msgstr "Lent"
+
+#: src/i18n/labels.ts:169
+msgid "Slowest"
+msgstr "Très lent"
+
+#: src/features/monsters/MonsterListPage.tsx:52
+msgid "Small"
+msgstr "Petits"
+
+#: src/features/monsters/MonsterDetailPage.tsx:105
+msgid "Small monster"
+msgstr "Petit monstre"
+
+#: src/i18n/labels.ts:145
+msgid "Snake Wyvern"
+msgstr "Wyverne serpent"
+
+#: src/components/States.tsx:41
+msgid "Something went wrong while loading this page."
+msgstr "Un problème est survenu au chargement de cette page."
+
+#: src/features/monsters/MonsterWeaknesses.tsx:23
+msgid "Sonic Bomb"
+msgstr "Bombe sonique"
+
+#: src/features/weapons/WeaponDetailPage.tsx:57
+msgid "Special ammo"
+msgstr "Munitions spéciales"
+
+#: src/features/quests/QuestListPage.tsx:85
+msgid "Stars"
+msgstr "Étoiles"
+
+#: src/features/monsters/MonsterDetailPage.tsx:37
+msgid "Start"
+msgstr "Départ"
+
+#: src/features/monsters/MonsterDetailPage.tsx:62
+#: src/features/monsters/MonsterDetailPage.tsx:130
+#: src/features/monsters/MonsterDetailPage.tsx:173
+msgid "Status"
+msgstr "Statuts"
+
+#: src/features/monsters/MonsterDetailPage.tsx:60
+msgid "Status thresholds"
+msgstr "Seuils des statuts"
+
+#: src/i18n/labels.ts:175
+msgid "Steam"
+msgstr "Vapeur"
+
+#: src/i18n/labels.ts:174
+msgid "Stew"
+msgstr "Ragoût"
+
+#: src/features/monsters/MonsterHitzones.tsx:50
+#: src/i18n/labels.ts:108
+msgid "Stun"
+msgstr "Étourdissement"
+
+#: src/features/quests/QuestDetailPage.tsx:103
+msgid "Subquest"
+msgstr "Sous-quête"
+
+#: src/features/quests/QuestDetailPage.tsx:73
+msgid "Subquest HR points"
+msgstr "Points de RC de sous-quête"
+
+#: src/features/quests/QuestDetailPage.tsx:72
+#: src/i18n/labels.ts:131
+msgid "Subquest reward"
+msgstr "Récompense de sous-quête"
+
+#: src/i18n/labels.ts:31
+msgid "Supply"
+msgstr "Provision"
+
+#: src/i18n/labels.ts:45
+msgid "Switch Axe"
+msgstr "Morpho-hache"
+
+#: src/i18n/labels.ts:39
+msgid "Sword and Shield"
+msgstr "Épée et bouclier"
+
+#: src/features/settings/SettingsPage.tsx:42
+msgid "System"
+msgstr "Système"
+
+#: src/features/install/InstallPrompt.tsx:16
+msgid "Tap <0/> Share in Safari"
+msgstr "Touchez <0/> Partager dans Safari"
+
+#: src/i18n/labels.ts:149
+msgid "Temnoceran"
+msgstr "Temnocère"
+
+#: src/features/settings/SettingsPage.tsx:56
+msgid "The app is installed on this device."
+msgstr "L'application est installée sur cet appareil."
+
+#: src/features/settings/SettingsPage.tsx:36
+#: src/features/settings/SettingsPage.tsx:38
+msgid "Theme"
+msgstr "Thème"
+
+#: src/features/settings/SettingsPage.tsx:59
+msgid "This browser does not offer installation. Use Chrome or Edge, or Safari on iPhone and iPad."
+msgstr "Ce navigateur ne propose pas l'installation. Utilisez Chrome ou Edge, ou Safari sur iPhone et iPad."
+
+#: src/app/NotFoundPage.tsx:14
+msgid "This link does not match any page or entry. Try the search instead."
+msgstr "Ce lien ne correspond à aucune page ni entrée. Essayez plutôt la recherche."
+
+#: src/app/RouteError.tsx:18
+msgid "This page could not be loaded"
+msgstr "Impossible de charger cette page"
+
+#: src/features/monsters/MonsterHitzones.tsx:32
+#: src/i18n/labels.ts:95
+msgid "Thunder"
+msgstr "Foudre"
+
+#: src/i18n/labels.ts:187
+msgid "Thunder res. up"
+msgstr "Rés. foudre +"
+
+#: src/features/quests/QuestDetailPage.tsx:68
+msgid "Time limit"
+msgstr "Temps limite"
+
+#: src/i18n/labels.ts:191
+msgid "Tipsy"
+msgstr "Pompette"
+
+#: src/i18n/labels.ts:32
+msgid "Tool"
+msgstr "Outil"
+
+#: src/i18n/labels.ts:11
+msgid "Trade goods"
+msgstr "Marchandises"
+
+#: src/features/items/ItemDetailPage.tsx:224
+msgid "Trade it for"
+msgstr "S'échange contre"
+
+#: src/features/village/TradesPage.tsx:66
+msgid "Trader"
+msgstr "Marchand"
+
+#: src/app/navigation.ts:46
+#: src/features/items/ItemDetailPage.tsx:94
+#: src/features/items/ItemDetailPage.tsx:126
+#: src/features/village/TradesPage.tsx:38
+#: src/features/village/TradesPage.tsx:58
+msgid "Trades"
+msgstr "Échanges"
+
+#: src/components/States.tsx:50
+msgid "Try again"
+msgstr "Réessayer"
+
+#: src/features/search/SearchPalette.tsx:183
+msgid "Type a name in French or English. Accents are optional."
+msgstr "Tapez un nom en français ou en anglais. Les accents sont facultatifs."
+
+#: src/i18n/labels.ts:151
+msgid "Unknown"
+msgstr "Inconnu"
+
+#: src/features/quests/QuestDetailPage.tsx:136
+msgid "Unlocked by"
+msgstr "Débloquée par"
+
+#: src/features/quests/QuestDetailPage.tsx:145
+msgid "Unlocks"
+msgstr "Débloque"
+
+#: src/features/settings/SettingsPage.tsx:159
+msgid "Unofficial fan project, free and non-commercial. Monster Hunter, its names, icons and maps are the property of CAPCOM CO., LTD."
+msgstr "Projet de fan non officiel, gratuit et non commercial. Monster Hunter, ses noms, icônes et cartes sont la propriété de CAPCOM CO., LTD."
+
+#: src/features/monsters/MonsterDetailPage.tsx:164
+#: src/features/quests/QuestDetailPage.tsx:123
+msgid "Unstable"
+msgstr "Instable"
+
+#: src/features/items/ItemDetailPage.tsx:182
+#: src/features/weapons/WeaponDetailPage.tsx:203
+msgid "Upgrade"
+msgstr "Améliorer"
+
+#: src/features/weapons/WeaponDetailPage.tsx:166
+msgid "Upgrade cost"
+msgstr "Coût d'amélioration"
+
+#: src/features/weapons/WeaponDetailPage.tsx:130
+msgid "Upgrade path"
+msgstr "Arbre d'amélioration"
+
+#: src/features/weapons/WeaponDetailPage.tsx:137
+msgid "Upgrades into"
+msgstr "S'améliore en"
+
+#: src/features/quests/QuestRow.tsx:33
+#: src/i18n/labels.ts:82
+msgid "Urgent"
+msgstr "Urgente"
+
+#: src/features/quests/QuestDetailPage.tsx:87
+msgid "Urgent quest"
+msgstr "Quête urgente"
+
+#: src/i18n/labels.ts:180
+msgid "Vegetable"
+msgstr "Légume"
+
+#: src/features/items/ItemDetailPage.tsx:236
+#: src/features/village/TradesPage.tsx:71
+msgid "Veggie Elder"
+msgstr "Doyen végétal"
+
+#: src/features/items/ItemDetailPage.tsx:143
+msgid "Veggie Elder, give"
+msgstr "Doyen végétal, donner"
+
+#: src/app/navigation.ts:53
+msgid "Village"
+msgstr "Village"
+
+#: src/i18n/labels.ts:57
+msgid "Waist"
+msgstr "Taille"
+
+#: src/features/monsters/MonsterHitzones.tsx:32
+#: src/i18n/labels.ts:94
+msgid "Water"
+msgstr "Eau"
+
+#: src/i18n/labels.ts:186
+msgid "Water res. up"
+msgstr "Rés. eau +"
+
+#: src/features/monsters/MonsterDetailPage.tsx:125
+#: src/features/monsters/MonsterDetailPage.tsx:135
+msgid "Weaknesses"
+msgstr "Faiblesses"
+
+#: src/features/search/kinds.ts:8
+msgid "Weapon"
+msgstr "Arme"
+
+#: src/features/weapons/WeaponListPage.tsx:99
+msgid "Weapon type"
+msgstr "Type d'arme"
+
+#: src/app/navigation.ts:38
+#: src/features/items/ItemDetailPage.tsx:171
+#: src/features/search/kinds.ts:21
+#: src/features/weapons/WeaponListPage.tsx:73
+#: src/features/weapons/WeaponListPage.tsx:93
+msgid "Weapons"
+msgstr "Armes"
+
+#: src/features/items/ItemDetailPage.tsx:156
+msgid "What it is used for"
+msgstr "À quoi il sert"
+
+#: src/features/village/HornNotes.tsx:19
+msgid "White"
+msgstr "Blanc"
+
+#: src/features/items/ItemDetailPage.tsx:228
+#: src/features/village/TradesPage.tsx:70
+msgid "Wyporium"
+msgstr "Wyporium"
+
+#: src/features/items/ItemDetailPage.tsx:130
+msgid "Wyporium, hand in"
+msgstr "Wyporium, donner"
+
+#: src/i18n/labels.ts:33
+msgid "Wystone"
+msgstr "Pierre wyverne"
+
+#: src/features/village/HornNotes.tsx:24
+msgid "Yellow"
+msgstr "Jaune"
+
+#: src/components/ImageViewer.tsx:257
+msgid "Zoom in"
+msgstr "Zoomer"
+
+#: src/components/ImageViewer.tsx:249
+msgid "Zoom out"
+msgstr "Dézoomer"

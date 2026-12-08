@@ -1,0 +1,174 @@
+@import "tailwindcss";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/geist-mono";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/*
+ * Design tokens. One accent (ember orange), cool zinc neutrals, both themes.
+ * Radius rule: panels 12px, controls 10px, chips and badges fully rounded.
+ * Rarity colours are sampled from the game's own equipment icons.
+ */
+:root {
+  --bg: #f5f5f7;
+  --shadow-edge: rgb(24 24 27 / 0.18);
+  --surface: #ffffff;
+  --surface-2: #efeff2;
+  --surface-3: #e4e4e9;
+  --border: #dedee4;
+  --text: #18181b;
+  --text-muted: #52525b;
+  --text-faint: #6e6e78;
+  --accent: #b4540c;
+  --accent-soft: #fbeadb;
+  --accent-contrast: #ffffff;
+  --good: #1d7a45;
+  --bad: #b42318;
+
+  --rarity-1: #6b6b74;
+  --rarity-2: #8a5c96;
+  --rarity-3: #a77d00;
+  --rarity-4: #c0566b;
+  --rarity-5: #2e8a4b;
+  --rarity-6: #2a86ad;
+  --rarity-7: #d03a3a;
+  --rarity-8: #4a6fd1;
+  --rarity-9: #c9631c;
+  --rarity-10: #b520b5;
+
+  --el-fire: #d9452b;
+  --el-water: #2b7fd9;
+  --el-thunder: #b08a00;
+  --el-ice: #2aa1b8;
+  --el-dragon: #7b48c9;
+  --el-status: #6b6b74;
+
+  --shadow-pop: 0 12px 40px -12px rgb(24 24 27 / 0.25);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #121215;
+  --shadow-edge: rgb(0 0 0 / 0.6);
+  --surface: #1a1a1e;
+  --surface-2: #222227;
+  --surface-3: #2c2c33;
+  --border: #2d2d34;
+  --text: #ececf0;
+  --text-muted: #a5a5ae;
+  --text-faint: #80808a;
+  --accent: #f0954a;
+  --accent-soft: #3a2516;
+  --accent-contrast: #1a1008;
+  --good: #5cc98a;
+  --bad: #f07a6a;
+
+  --rarity-1: #e8e8ec;
+  --rarity-2: #c19ac9;
+  --rarity-3: #f5cf5c;
+  --rarity-4: #ee97a8;
+  --rarity-5: #79cf91;
+  --rarity-6: #9cd9f0;
+  --rarity-7: #f86464;
+  --rarity-8: #93b2f8;
+  --rarity-9: #f89c5e;
+  --rarity-10: #f34af3;
+
+  --el-fire: #f2765c;
+  --el-water: #64a8f0;
+  --el-thunder: #f0cf45;
+  --el-ice: #6fd3e4;
+  --el-dragon: #b28cf0;
+  --el-status: #b9b9c2;
+
+  --shadow-pop: 0 16px 48px -12px rgb(0 0 0 / 0.6);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, "SFMono-Regular", monospace;
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-line: var(--border);
+  --color-fg: var(--text);
+  --color-muted: var(--text-muted);
+  --color-faint: var(--text-faint);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-contrast: var(--accent-contrast);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+}
+
+/* z-index scale: content 0, sticky headers 10, navigation 20, overlays 40 */
+
+html {
+  background: var(--bg);
+  color: var(--text);
+  -webkit-tap-highlight-color: transparent;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+  min-height: 100dvh;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Pixel-art game icons stay crisp when scaled. */
+.game-icon {
+  image-rendering: auto;
+}
+
+.pressable {
+  transition: transform 140ms var(--ease-out), background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+.pressable:active {
+  transform: scale(0.97);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/*
+ * Horizontal scroll hint for wide tables on phones: a soft shadow appears on the side that has
+ * more content and disappears at the end. The "local" layers cover the shadows at each end.
+ */
+.scroll-shadow-x {
+  background:
+    linear-gradient(to right, var(--bg) 40%, transparent) left / 32px 100% no-repeat local,
+    linear-gradient(to left, var(--bg) 40%, transparent) right / 32px 100% no-repeat local,
+    radial-gradient(farthest-side at 100% 50%, var(--shadow-edge), transparent) right / 14px 100% no-repeat scroll;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pressable:active {
+    transform: none;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

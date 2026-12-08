@@ -1,0 +1,51 @@
+{
+  "name": "mh4u-database",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Bilingual (FR/EN) offline-first database for Monster Hunter 4 Ultimate",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.scripts.json --noEmit",
+    "test": "vitest run",
+    "i18n:extract": "lingui extract --clean",
+    "i18n:compile": "lingui compile",
+    "i18n:fr": "python scripts/i18n/fill-fr-catalog.py",
+    "data:sources": "bun scripts/fetch-sources.ts",
+    "data:kiranico": "bun scripts/fetch-kiranico.ts",
+    "data:build": "bun scripts/build-data.ts",
+    "data:images": "bun scripts/build-images.ts",
+    "data:all": "bun run data:sources && bun run data:kiranico && bun run data:build && bun run data:images"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@lingui/core": "^6.12.0",
+    "@lingui/react": "^6.12.0",
+    "@phosphor-icons/react": "^2.1.10",
+    "@tanstack/react-virtual": "^3.14.32",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.3"
+  },
+  "devDependencies": {
+    "@lingui/cli": "^6.12.0",
+    "@lingui/conf": "^6.12.0",
+    "@lingui/vite-plugin": "^6.12.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/bun": "^1.4.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "fflate": "^0.8.4",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}
