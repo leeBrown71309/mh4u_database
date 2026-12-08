@@ -1,0 +1,63 @@
+name: Deploy
+
+# Every merge into main is built and published on the VPS, where nginx serves the static files.
+# Releases are uploaded side by side and switched with a symlink, so visitors never see a
+# half-uploaded version, and the previous releases stay available for a quick rollback.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Never two deployments at once; a newer one waits instead of interrupting an upload.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+env:
+  APP_DIR: /var/www/mh4u-database
+  # Number of releases kept on the server (the live one included).
+  KEEP_RELEASES: 3
+
+jobs:
+  deploy:
+    name: Build and deploy to the VPS
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bun run test
+      - run: bun run build
+
+      - name: Upload the release
+        uses: appleboy/scp-action@v1
+        with:
+          host: ${{ secrets.SSH_HOST }}
+          username: ${{ secrets.SSH_USER }}
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          source: "dist/*"
+          target: ${{ env.APP_DIR }}/releases/${{ github.sha }}
+          strip_components: 1
+          rm: true
+          command_timeout: 10m
+
+      - name: Switch to the new release
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.SSH_HOST }}
+          username: ${{ secrets.SSH_USER }}
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          command_timeout: 2m
+          script: |
+            set -e
+            cd "${{ env.APP_DIR }}"
+            test -f "releases/${{ github.sha }}/index.html"
+            # Atomic switch: the new link replaces the old one in a single rename.
+            ln -sfn "releases/${{ github.sha }}" current.next
+            mv -T current.next current
+            # Keep the most recent releases, never the live one.
+            ls -1dt releases/*/ | tail -n +$(( ${{ env.KEEP_RELEASES }} + 1 )) | grep -v "${{ github.sha }}" | xargs -r rm -rf
+            echo "Live release: $(readlink current)"
