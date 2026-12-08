@@ -90,6 +90,18 @@ src/
 - **i18n**: [Lingui](https://lingui.dev/) for the interface; game text comes from the data in both languages.
 - **Styling**: Tailwind CSS v4 with CSS variables for both themes, Geist fonts, Phosphor icons.
 
+## Contributing and deployment
+
+- Work happens on `dev` (or a feature branch) and reaches `main` only through a pull request. `main` is
+  protected: no direct push, no force push, one approving review and the `Checks (typecheck, tests, build)`
+  CI job ([ci.yml](.github/workflows/ci.yml)) are required.
+- Every merge into `main` runs [deploy.yml](.github/workflows/deploy.yml): the app is built, uploaded to the
+  server in `releases/<commit>` and made live by switching the `current` symlink. The three latest releases
+  are kept; to roll back, point `current` at an older one.
+- The site is static, so nginx serves it directly (no Node process): see
+  [deploy/nginx/mh4u-database.conf](deploy/nginx/mh4u-database.conf) for its cache rules.
+- The workflow needs three repository secrets: `SSH_HOST`, `SSH_USER` and `SSH_PRIVATE_KEY`.
+
 ## Credits
 
 - [MonsterHunter4UDatabase](https://github.com/gatheringhallstudios/MonsterHunter4UDatabase)
