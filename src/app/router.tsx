@@ -62,6 +62,14 @@ const routes: RouteObject[] = [
         path: "skills/:id",
         ...page(() => import("@/features/skills/SkillDetailPage"), ["skills", "armor", "decorations"]),
       },
+      {
+        path: "builder",
+        ...page(() => import("@/features/builder/BuilderPage"), ["weapons", "armor", "decorations", "skills"]),
+      },
+      {
+        path: "set-search",
+        ...page(() => import("@/features/builder/SetSearchPage"), ["armor", "decorations", "skills"]),
+      },
       { path: "quests", ...page(() => import("@/features/quests/QuestListPage"), ["quests"]) },
       { path: "quests/:id", ...page(() => import("@/features/quests/QuestDetailPage"), ["quests", "quest-rewards"]) },
       { path: "locations", ...page(() => import("@/features/locations/LocationListPage"), ["locations"]) },

@@ -22,15 +22,44 @@ msgstr "{0} icônes enregistrées sur cet appareil"
 msgid "{0} min"
 msgstr "{0} min"
 
+#. placeholder {0}: next.missing
+#. placeholder {1}: tr(next.skill.name)
+#: src/features/builder/BuildResults.tsx:134
+msgid "{0} more: {1}"
+msgstr "Encore {0} : {1}"
+
+#. placeholder {0}: skill.points
+#: src/features/builder/SetSearchPage.tsx:65
+msgid "{0} points"
+msgstr "{0} points"
+
 #. placeholder {0}: melody.duration
 #: src/features/village/HornPage.tsx:19
 msgid "{0} s"
 msgstr "{0} s"
 
+#. placeholder {0}: results.length
+#: src/features/builder/SetSearchPage.tsx:375
+msgid "{0} sets found before the search stopped, best defense first."
+msgstr "{0} sets trouvés avant l'arrêt de la recherche, meilleure défense en premier."
+
+#. placeholder {0}: results.length
+#: src/features/builder/SetSearchPage.tsx:374
+msgid "{0} sets found, best defense first."
+msgstr "{0} sets trouvés, meilleure défense en premier."
+
 #: src/components/Badges.tsx:93
 #: src/components/Badges.tsx:93
 msgid "{count} slots"
 msgstr "{count} emplacements"
+
+#: src/features/builder/Pickers.tsx:344
+msgid "{freeSlots} free slots"
+msgstr "{freeSlots} emplacements libres"
+
+#: src/features/builder/SetSearchPage.tsx:84
+msgid "{MAX_WANTED_SKILLS} skills at most."
+msgstr "{MAX_WANTED_SKILLS} talents au maximum."
 
 #: src/components/Badges.tsx:43
 msgid "{stars} stars"
@@ -44,13 +73,30 @@ msgstr "{value} sur 3"
 msgid "{value} stars"
 msgstr "{value} étoiles"
 
+#: src/features/builder/Pickers.tsx:342
+msgid "1 free slot: only 1-slot decorations fit."
+msgstr "1 emplacement libre : seuls les joyaux à 1 emplacement rentrent."
+
 #: src/features/settings/SettingsPage.tsx:156
 msgid "About and credits"
 msgstr "À propos et crédits"
 
+#: src/features/builder/BuildResults.tsx:201
 #: src/features/skills/SkillDetailPage.tsx:50
 msgid "Activated skills"
 msgstr "Talents activés"
+
+#: src/features/builder/Pickers.tsx:334
+msgid "Add a decoration"
+msgstr "Ajouter un joyau"
+
+#: src/features/builder/SetSearchPage.tsx:82
+msgid "Add a skill"
+msgstr "Ajouter un talent"
+
+#: src/features/builder/SetSearchPage.tsx:82
+msgid "Add a skill: attack, guard..."
+msgstr "Ajouter un talent : attaque, garde..."
 
 #: src/features/settings/SettingsPage.tsx:57
 msgid "Add the app to your home screen or desktop: it opens full screen and works offline."
@@ -65,6 +111,8 @@ msgid "after"
 msgstr "après"
 
 #: src/features/armor/ArmorListPage.tsx:113
+#: src/features/builder/Pickers.tsx:193
+#: src/features/builder/SetSearchPage.tsx:163
 #: src/features/decorations/DecorationListPage.tsx:76
 #: src/features/monsters/MonsterListPage.tsx:53
 #: src/features/quests/QuestListPage.tsx:89
@@ -76,6 +124,10 @@ msgstr "Tout"
 #: src/features/village/CanteenPage.tsx:35
 msgid "All bonuses"
 msgstr "Tous les bonus"
+
+#: src/features/builder/Pickers.tsx:117
+msgid "All rarities"
+msgstr "Toutes les raretés"
 
 #: src/app/RootLayout.tsx:118
 #: src/app/RootLayout.tsx:134
@@ -108,6 +160,7 @@ msgid "Any element"
 msgstr "Tout élément"
 
 #: src/features/armor/ArmorListPage.tsx:103
+#: src/features/builder/SetSearchPage.tsx:190
 msgid "Any rarity"
 msgstr "Toute rareté"
 
@@ -123,7 +176,7 @@ msgstr "Zone {number}"
 msgid "Arena"
 msgstr "Arène"
 
-#: src/app/navigation.ts:39
+#: src/app/navigation.ts:41
 #: src/features/armor/ArmorListPage.tsx:57
 #: src/features/armor/ArmorListPage.tsx:76
 #: src/features/items/ItemDetailPage.tsx:194
@@ -137,6 +190,8 @@ msgstr "Armures"
 msgid "Arms"
 msgstr "Bras"
 
+#: src/features/builder/BuilderPage.tsx:118
+#: src/features/builder/Pickers.tsx:288
 #: src/features/weapons/WeaponDetailPage.tsx:160
 msgid "Attack"
 msgstr "Attaque"
@@ -148,6 +203,11 @@ msgstr "Attaque +"
 #: src/i18n/labels.ts:167
 msgid "Average"
 msgstr "Moyen"
+
+#: src/components/ScrollTopButton.tsx:45
+#: src/components/ScrollTopButton.tsx:46
+msgid "Back to top"
+msgstr "Revenir en haut"
 
 #: src/i18n/labels.ts:13
 msgid "Bait"
@@ -208,7 +268,11 @@ msgstr "Prix d'achat"
 msgid "Camp"
 msgstr "Camp"
 
-#: src/app/navigation.ts:45
+#: src/features/builder/SetSearchPage.tsx:219
+msgid "Cancel"
+msgstr "Annuler"
+
+#: src/app/navigation.ts:49
 #: src/features/village/CanteenPage.tsx:18
 #: src/features/village/CanteenPage.tsx:26
 msgid "Canteen"
@@ -250,6 +314,24 @@ msgstr "Torse"
 msgid "Choose <0/> Add to Home Screen"
 msgstr "Choisissez <0/> Sur l'écran d'accueil"
 
+#: src/features/builder/Pickers.tsx:258
+msgid "Choose a weapon"
+msgstr "Choisir une arme"
+
+#: src/features/builder/SetSearchPage.tsx:339
+msgid "Choose the skills you want, then search: the sets that activate all of them show up here."
+msgstr "Choisissez les talents voulus, puis lancez la recherche : les sets qui les activent tous s'afficheront ici."
+
+#. placeholder {0}: label(ARMOR_SLOTS, slot)
+#: src/features/builder/Pickers.tsx:181
+msgid "Choose: {0}"
+msgstr "Choisir : {0}"
+
+#: src/features/builder/GearCard.tsx:65
+msgid "Choose..."
+msgstr "Choisir..."
+
+#: src/components/Combobox.tsx:139
 #: src/components/Controls.tsx:31
 #: src/features/home/HomePage.tsx:58
 #: src/features/search/SearchPalette.tsx:137
@@ -261,7 +343,9 @@ msgid "Clear history"
 msgstr "Effacer l'historique"
 
 #: src/app/RootLayout.tsx:139
-#: src/components/ImageViewer.tsx:238
+#: src/components/ImageViewer.tsx:221
+#: src/features/builder/PickerSheet.tsx:46
+#: src/features/builder/PickerSheet.tsx:57
 #: src/features/install/InstallPrompt.tsx:98
 msgid "Close"
 msgstr "Fermer"
@@ -282,7 +366,7 @@ msgstr "Enduits"
 msgid "Coin / Ticket"
 msgstr "Pièce / Ticket"
 
-#: src/app/navigation.ts:37
+#: src/app/navigation.ts:39
 #: src/features/items/CombinationsPage.tsx:18
 #: src/features/items/CombinationsPage.tsx:36
 msgid "Combinations"
@@ -305,6 +389,10 @@ msgstr "Produit"
 #: src/i18n/labels.ts:20
 msgid "Consumable"
 msgstr "Consommable"
+
+#: src/features/builder/BuilderPage.tsx:71
+msgid "Copy failed"
+msgstr "Copie impossible"
 
 #: src/features/items/ItemDetailPage.tsx:96
 #: src/features/items/ItemDetailPage.tsx:167
@@ -353,7 +441,15 @@ msgstr "Les données sont toujours disponibles hors ligne. Les icônes sont enre
 msgid "Decoration"
 msgstr "Joyau"
 
-#: src/app/navigation.ts:40
+#: src/features/builder/GearCard.tsx:132
+msgid "Decoration ({freeSlots} slots)"
+msgstr "Joyau ({freeSlots} emplacements)"
+
+#: src/features/builder/GearCard.tsx:132
+msgid "Decoration (1 slot)"
+msgstr "Joyau (1 emplacement)"
+
+#: src/app/navigation.ts:42
 #: src/features/decorations/DecorationListPage.tsx:48
 #: src/features/decorations/DecorationListPage.tsx:64
 #: src/features/items/ItemDetailPage.tsx:208
@@ -363,8 +459,18 @@ msgid "Decorations"
 msgstr "Joyaux"
 
 #: src/features/armor/ArmorDetailPage.tsx:44
+#: src/features/builder/BuildResults.tsx:168
 msgid "Defense"
 msgstr "Défense"
+
+#. placeholder {0}: result.defense
+#: src/features/builder/SetSearchPage.tsx:280
+msgid "Defense <0>{0}</0>"
+msgstr "Défense <0>{0}</0>"
+
+#: src/features/builder/BuildResults.tsx:215
+msgid "Defense and resistances"
+msgstr "Défense et résistances"
 
 #: src/features/weapons/WeaponDetailPage.tsx:164
 msgid "Defense bonus"
@@ -444,7 +550,7 @@ msgstr "Agrandir la carte"
 msgid "Enraged"
 msgstr "Enragé"
 
-#: src/app/navigation.ts:52
+#: src/app/navigation.ts:56
 msgid "Equipment"
 msgstr "Équipement"
 
@@ -484,9 +590,15 @@ msgstr "Frais"
 msgid "Felyne skills"
 msgstr "Talents de Félyne"
 
+#: src/features/builder/Pickers.tsx:195
+#: src/features/builder/SetSearchPage.tsx:165
 #: src/i18n/labels.ts:69
 msgid "Female"
 msgstr "Femme"
+
+#: src/features/builder/GearCard.tsx:168
+msgid "Fewer points"
+msgstr "Moins de points"
 
 #: src/features/weapons/WeaponListPage.tsx:123
 msgid "Filter by name"
@@ -508,6 +620,10 @@ msgstr "Amélioration finale"
 #: src/features/weapons/WeaponListPage.tsx:126
 msgid "Final upgrades only"
 msgstr "Améliorations finales seulement"
+
+#: src/features/builder/BuilderPage.tsx:255
+msgid "Find a set"
+msgstr "Trouver un set"
 
 #: src/features/monsters/MonsterHitzones.tsx:32
 #: src/i18n/labels.ts:93
@@ -531,7 +647,7 @@ msgstr "Poisson"
 msgid "Fishing"
 msgstr "Pêche"
 
-#: src/components/ImageViewer.tsx:254
+#: src/components/ImageViewer.tsx:237
 msgid "Fit to screen"
 msgstr "Ajuster à l'écran"
 
@@ -578,6 +694,15 @@ msgstr "Les noms suivent les versions officielles françaises et anglaises du je
 #: src/i18n/labels.ts:123
 msgid "Gathering"
 msgstr "Récolte"
+
+#: src/features/builder/BuilderPage.tsx:280
+msgid "Gear"
+msgstr "Équipement"
+
+#: src/features/builder/Pickers.tsx:189
+#: src/features/builder/SetSearchPage.tsx:159
+msgid "Gender"
+msgstr "Genre"
 
 #: src/features/install/InstallPrompt.tsx:113
 msgid "Got it"
@@ -634,6 +759,10 @@ msgstr "Herbivore"
 msgid "High Rank"
 msgstr "Rang supérieur"
 
+#: src/features/builder/SetSearchPage.tsx:182
+msgid "Highest armor rarity"
+msgstr "Rareté maximale des armures"
+
 #: src/features/monsters/MonsterHitzones.tsx:35
 msgid "Hitzone values"
 msgstr "Valeurs des zones de dégâts"
@@ -643,12 +772,12 @@ msgstr "Valeurs des zones de dégâts"
 msgid "Hitzones"
 msgstr "Zones de dégâts"
 
-#: src/app/navigation.ts:32
+#: src/app/navigation.ts:34
 #: src/app/NotFoundPage.tsx:25
 msgid "Home"
 msgstr "Accueil"
 
-#: src/app/navigation.ts:44
+#: src/app/navigation.ts:48
 #: src/features/village/HornPage.tsx:32
 #: src/features/village/HornPage.tsx:40
 msgid "Horn melodies"
@@ -662,15 +791,17 @@ msgstr "Comment l'obtenir"
 msgid "HR points"
 msgstr "Points de RC"
 
-#: src/features/quests/QuestListPage.tsx:68
+#: src/features/quests/QuestListPage.tsx:70
 msgid "Hub"
 msgstr "Comptoir"
 
-#: src/app/navigation.ts:50
+#: src/app/navigation.ts:54
 msgid "Hunt"
 msgstr "Chasse"
 
 #: src/features/armor/ArmorListPage.tsx:109
+#: src/features/builder/BuilderPage.tsx:95
+#: src/features/builder/SetSearchPage.tsx:150
 #: src/features/skills/SkillDetailPage.tsx:92
 msgid "Hunter type"
 msgstr "Type de chasseur"
@@ -736,7 +867,7 @@ msgstr "Objet"
 msgid "Item type"
 msgstr "Type d'objet"
 
-#: src/app/navigation.ts:36
+#: src/app/navigation.ts:38
 #: src/features/items/ItemListPage.tsx:50
 #: src/features/items/ItemListPage.tsx:71
 #: src/features/search/kinds.ts:19
@@ -781,6 +912,10 @@ msgstr "Grand monstre"
 msgid "Later"
 msgstr "Plus tard"
 
+#: src/features/builder/SetSearchPage.tsx:203
+msgid "Leave out sets with a negative skill"
+msgstr "Écarter les sets avec un talent négatif"
+
 #: src/features/village/TradesPage.tsx:77
 msgid "Left: what you hand in. Right: what you receive."
 msgstr "À gauche : ce que vous donnez. À droite : ce que vous recevez."
@@ -801,6 +936,10 @@ msgstr "Clair"
 msgid "Light Bowgun"
 msgstr "Fusarbalète léger"
 
+#: src/features/builder/BuilderPage.tsx:71
+msgid "Link copied"
+msgstr "Lien copié"
+
 #: src/features/home/HomePage.tsx:138
 msgid "Loading"
 msgstr "Chargement"
@@ -810,7 +949,7 @@ msgstr "Chargement"
 msgid "Location"
 msgstr "Lieu"
 
-#: src/app/navigation.ts:43
+#: src/app/navigation.ts:47
 #: src/features/locations/LocationListPage.tsx:14
 #: src/features/locations/LocationListPage.tsx:16
 #: src/features/search/kinds.ts:25
@@ -845,6 +984,8 @@ msgstr "Récompense principale A"
 msgid "Main reward B"
 msgstr "Récompense principale B"
 
+#: src/features/builder/Pickers.tsx:194
+#: src/features/builder/SetSearchPage.tsx:164
 #: src/i18n/labels.ts:68
 msgid "Male"
 msgstr "Homme"
@@ -859,7 +1000,7 @@ msgstr "Carte : {0}"
 msgid "Marked with * in the source data"
 msgstr "Marqué d'un * dans les données sources"
 
-#: src/app/navigation.ts:51
+#: src/app/navigation.ts:55
 #: src/features/armor/ArmorDetailPage.tsx:78
 #: src/features/weapons/WeaponDetailPage.tsx:193
 msgid "Materials"
@@ -915,7 +1056,7 @@ msgstr "Espèces, notes et niveau de danger des monstres."
 msgid "Monster, item, quest, weapon, skill..."
 msgstr "Monstre, objet, quête, arme, talent..."
 
-#: src/app/navigation.ts:35
+#: src/app/navigation.ts:37
 #: src/features/items/ItemDetailPage.tsx:90
 #: src/features/locations/LocationDetailPage.tsx:137
 #: src/features/monsters/MonsterListPage.tsx:25
@@ -933,6 +1074,10 @@ msgstr "Monstres, quêtes, objets et équipement de Monster Hunter 4 Ultimate, e
 msgid "More"
 msgstr "Plus"
 
+#: src/features/builder/GearCard.tsx:185
+msgid "More points"
+msgstr "Plus de points"
+
 #: src/i18n/labels.ts:112
 msgid "Mount"
 msgstr "Monte"
@@ -941,11 +1086,13 @@ msgstr "Monte"
 msgid "Moves to"
 msgstr "Se déplace en"
 
-#: src/features/quests/QuestListPage.tsx:64
+#: src/features/quests/QuestListPage.tsx:66
 msgid "Name or goal, all hubs"
 msgstr "Nom ou objectif, tous comptoirs"
 
 #: src/features/armor/ArmorListPage.tsx:81
+#: src/features/builder/Pickers.tsx:184
+#: src/features/builder/Pickers.tsx:337
 #: src/features/decorations/DecorationListPage.tsx:69
 msgid "Name or skill"
 msgstr "Nom ou talent"
@@ -961,6 +1108,10 @@ msgstr "Nécessite le talent Éveil"
 #: src/i18n/labels.ts:140
 msgid "Neopteron"
 msgstr "Néoptère"
+
+#: src/features/builder/BuilderPage.tsx:267
+msgid "New build"
+msgstr "Nouveau build"
 
 #: src/features/armor/ArmorListPage.tsx:123
 msgid "No armor matches this filter."
@@ -982,6 +1133,10 @@ msgstr "Pas de nom français dans les sources"
 msgid "No item matches this filter."
 msgstr "Aucun objet ne correspond à ce filtre."
 
+#: src/components/Combobox.tsx:157
+msgid "No match for \"{text}\"."
+msgstr "Aucun résultat pour « {text} »."
+
 #: src/features/monsters/MonsterListPage.tsx:60
 msgid "No monster matches this filter."
 msgstr "Aucun monstre ne correspond à ce filtre."
@@ -998,7 +1153,15 @@ msgstr "Aucun résultat pour « {deferredQuery} »."
 msgid "No reward recorded for this rank."
 msgstr "Aucune récompense enregistrée pour ce rang."
 
-#: src/features/skills/SkillListPage.tsx:71
+#: src/features/builder/SetSearchPage.tsx:357
+msgid "No set activates all these skills. Try fewer skills, a weapon with more slots, a better talisman or a higher rarity."
+msgstr "Aucun set n'active tous ces talents. Essayez avec moins de talents, une arme avec plus d'emplacements, un meilleur talisman ou une rareté plus élevée."
+
+#: src/features/builder/BuildResults.tsx:67
+msgid "No skill is active yet. Skills turn on at 10 points in a skill tree."
+msgstr "Aucun talent activé pour l'instant. Un talent s'active à partir de 10 points dans son arbre."
+
+#: src/features/skills/SkillListPage.tsx:75
 msgid "No skill matches this filter."
 msgstr "Aucun talent ne correspond à ce filtre."
 
@@ -1029,9 +1192,17 @@ msgstr "Notes"
 msgid "Notes of your horn"
 msgstr "Notes de votre corne"
 
+#: src/features/builder/SetSearchPage.tsx:298
+msgid "Nothing"
+msgstr "Aucune pièce"
+
 #: src/app/NotFoundPage.tsx:11
 msgid "Nothing here"
 msgstr "Rien ici"
+
+#: src/features/builder/Pickers.tsx:72
+msgid "Nothing matches this search."
+msgstr "Rien ne correspond à cette recherche."
 
 #: src/features/settings/SettingsPage.tsx:107
 msgid "Offline images"
@@ -1045,14 +1216,26 @@ msgstr "Sur iPhone et iPad, installez-la depuis le menu Partager de Safari."
 msgid "On this page"
 msgstr "Sur cette page"
 
+#: src/features/builder/SetSearchPage.tsx:288
+msgid "Open in the builder"
+msgstr "Ouvrir dans le créateur"
+
 #: src/features/install/InstallPrompt.tsx:92
 msgid "Open it from your home screen, full screen, even without a connection."
 msgstr "Ouvrez-la depuis votre écran d'accueil, en plein écran, même sans connexion."
+
+#: src/features/builder/SetSearchPage.tsx:477
+msgid "Open the builder"
+msgstr "Ouvrir le créateur"
 
 #. placeholder {0}: index + 1
 #: src/features/decorations/DecorationDetailPage.tsx:40
 msgid "Option {0}"
 msgstr "Option {0}"
+
+#: src/features/builder/BuilderPage.tsx:123
+msgid "Or only its slots"
+msgstr "Ou seulement ses emplacements"
 
 #: src/features/village/HornNotes.tsx:26
 msgid "Orange"
@@ -1095,6 +1278,10 @@ msgstr "Piège-fosse"
 msgid "Plant"
 msgstr "Plante"
 
+#: src/features/builder/GearCard.tsx:246
+msgid "Points of {label}"
+msgstr "{label} : points"
+
 #: src/i18n/labels.ts:98
 #: src/i18n/labels.ts:105
 msgid "Poison"
@@ -1129,11 +1316,11 @@ msgstr "Quête"
 msgid "Quest rewards"
 msgstr "Récompenses de quête"
 
-#: src/app/navigation.ts:42
+#: src/app/navigation.ts:46
 #: src/features/monsters/MonsterDetailPage.tsx:129
 #: src/features/monsters/MonsterDetailPage.tsx:155
-#: src/features/quests/QuestListPage.tsx:36
-#: src/features/quests/QuestListPage.tsx:58
+#: src/features/quests/QuestListPage.tsx:38
+#: src/features/quests/QuestListPage.tsx:60
 #: src/features/search/kinds.ts:20
 msgid "Quests"
 msgstr "Quêtes"
@@ -1147,6 +1334,7 @@ msgid "Rapid fire"
 msgstr "Tir rapide"
 
 #: src/features/armor/ArmorListPage.tsx:99
+#: src/features/builder/Pickers.tsx:112
 msgid "Rarity"
 msgstr "Rareté"
 
@@ -1154,7 +1342,12 @@ msgstr "Rareté"
 msgid "Rarity {rarity}"
 msgstr "Rareté {rarity}"
 
+#: src/features/builder/SetSearchPage.tsx:190
+msgid "Rarity {rarity} at most"
+msgstr "Rareté {rarity} au maximum"
+
 #: src/features/armor/ArmorListPage.tsx:104
+#: src/features/builder/Pickers.tsx:120
 msgid "Rarity {value}"
 msgstr "Rareté {value}"
 
@@ -1184,6 +1377,17 @@ msgstr "Rouge"
 #: src/features/weapons/WeaponDetailPage.tsx:54
 msgid "Reload"
 msgstr "Rechargement"
+
+#. placeholder {0}: item?.name ?? slotLabel
+#. placeholder {0}: tr(decoration.name)
+#: src/features/builder/GearCard.tsx:96
+#: src/features/builder/GearCard.tsx:118
+msgid "Remove {0}"
+msgstr "Retirer {0}"
+
+#: src/features/builder/SetSearchPage.tsx:102
+msgid "Remove {name}"
+msgstr "Retirer {name}"
 
 #: src/features/armor/ArmorDetailPage.tsx:52
 msgid "Resistances"
@@ -1222,6 +1426,7 @@ msgstr "Débris"
 #: src/app/NotFoundPage.tsx:22
 #: src/app/RootLayout.tsx:41
 #: src/app/RootLayout.tsx:56
+#: src/features/builder/SetSearchPage.tsx:231
 msgid "Search"
 msgstr "Rechercher"
 
@@ -1233,6 +1438,11 @@ msgstr "Monstres, objets, quêtes, équipement..."
 msgid "Search the database"
 msgstr "Rechercher dans la base"
 
+#. placeholder {0}: state.found
+#: src/features/builder/SetSearchPage.tsx:213
+msgid "Searching... {0} sets found"
+msgstr "Recherche... {0} sets trouvés"
+
 #: src/i18n/labels.ts:219
 msgid "Secret area"
 msgstr "Zone secrète"
@@ -1241,11 +1451,27 @@ msgstr "Zone secrète"
 msgid "Sell price"
 msgstr "Prix de vente"
 
-#: src/app/navigation.ts:33
+#: src/app/navigation.ts:44
+#: src/features/builder/BuilderPage.tsx:235
+#: src/features/builder/BuilderPage.tsx:248
+msgid "Set builder"
+msgstr "Créateur de set"
+
+#: src/app/navigation.ts:45
+#: src/features/builder/SetSearchPage.tsx:399
+#: src/features/builder/SetSearchPage.tsx:474
+msgid "Set search"
+msgstr "Recherche de sets"
+
+#: src/app/navigation.ts:35
 #: src/features/settings/SettingsPage.tsx:189
 #: src/features/settings/SettingsPage.tsx:192
 msgid "Settings"
 msgstr "Réglages"
+
+#: src/features/builder/BuilderPage.tsx:71
+msgid "Share"
+msgstr "Partager"
 
 #: src/components/SharpnessBar.tsx:26
 #: src/components/SharpnessBar.tsx:34
@@ -1268,6 +1494,11 @@ msgstr "Piège électrique"
 msgid "Shot"
 msgstr "Projectile"
 
+#. placeholder {0}: Math.min(RESULTS_PAGE, results.length - shown)
+#: src/features/builder/SetSearchPage.tsx:388
+msgid "Show {0} more"
+msgstr "Afficher {0} de plus"
+
 #: src/features/items/ItemDetailPage.tsx:56
 #: src/features/items/ItemSources.tsx:29
 #: src/features/items/ItemSources.tsx:69
@@ -1275,6 +1506,10 @@ msgstr "Projectile"
 #: src/features/skills/SkillDetailPage.tsx:107
 msgid "Show {hidden} more"
 msgstr "Afficher {hidden} de plus"
+
+#: src/features/builder/Pickers.tsx:85
+msgid "Show {more} more"
+msgstr "Afficher {more} de plus"
 
 #: src/features/monsters/MonsterListPage.tsx:47
 msgid "Size"
@@ -1284,16 +1519,41 @@ msgstr "Taille"
 msgid "Skill"
 msgstr "Talent"
 
-#: src/features/skills/SkillListPage.tsx:66
+#: src/features/builder/GearCard.tsx:233
+msgid "Skill 1"
+msgstr "Talent 1"
+
+#: src/features/builder/GearCard.tsx:238
+msgid "Skill 1: type a name"
+msgstr "Talent 1 : tapez un nom"
+
+#: src/features/builder/GearCard.tsx:233
+msgid "Skill 2"
+msgstr "Talent 2"
+
+#: src/features/builder/GearCard.tsx:238
+msgid "Skill 2: type a name"
+msgstr "Talent 2 : tapez un nom"
+
+#: src/features/builder/BuildResults.tsx:208
+msgid "Skill points"
+msgstr "Points de talents"
+
+#: src/features/builder/BuildResults.tsx:109
+msgid "Skill tree"
+msgstr "Arbre"
+
+#: src/features/skills/SkillListPage.tsx:70
 msgid "Skill tree or skill"
 msgstr "Arbre ou talent"
 
-#: src/app/navigation.ts:41
+#: src/app/navigation.ts:43
 #: src/features/armor/ArmorDetailPage.tsx:71
+#: src/features/builder/BuilderPage.tsx:281
 #: src/features/decorations/DecorationDetailPage.tsx:30
 #: src/features/search/kinds.ts:24
-#: src/features/skills/SkillListPage.tsx:44
-#: src/features/skills/SkillListPage.tsx:62
+#: src/features/skills/SkillListPage.tsx:48
+#: src/features/skills/SkillListPage.tsx:66
 msgid "Skills"
 msgstr "Talents"
 
@@ -1311,6 +1571,7 @@ msgid "Slot"
 msgstr "Emplacement"
 
 #: src/features/armor/ArmorDetailPage.tsx:46
+#: src/features/builder/GearCard.tsx:220
 #: src/features/decorations/DecorationListPage.tsx:72
 #: src/features/weapons/WeaponDetailPage.tsx:163
 msgid "Slots"
@@ -1412,6 +1673,16 @@ msgstr "Épée et bouclier"
 msgid "System"
 msgstr "Système"
 
+#: src/features/builder/BuilderPage.tsx:166
+#: src/features/builder/BuildResults.tsx:100
+#: src/features/builder/SetSearchPage.tsx:198
+msgid "Talisman"
+msgstr "Talisman"
+
+#: src/features/builder/GearCard.tsx:223
+msgid "Talisman slots"
+msgstr "Emplacements du talisman"
+
 #: src/features/install/InstallPrompt.tsx:16
 msgid "Tap <0/> Share in Safari"
 msgstr "Touchez <0/> Partager dans Safari"
@@ -1423,6 +1694,22 @@ msgstr "Temnocère"
 #: src/features/settings/SettingsPage.tsx:56
 msgid "The app is installed on this device."
 msgstr "L'application est installée sur cet appareil."
+
+#: src/features/builder/SetSearchPage.tsx:372
+msgid "The first {RESULT_LIMIT} sets found, best defense first."
+msgstr "Les {RESULT_LIMIT} premiers sets trouvés, meilleure défense en premier."
+
+#: src/features/builder/SetSearchPage.tsx:347
+msgid "The search failed. Try again, or with fewer skills."
+msgstr "La recherche a échoué. Réessayez, ou avec moins de talents."
+
+#: src/features/builder/SetSearchPage.tsx:337
+msgid "The search runs in the background: you can keep using the page."
+msgstr "La recherche tourne en arrière-plan : vous pouvez continuer à utiliser la page."
+
+#: src/features/builder/SetSearchPage.tsx:362
+msgid "The search stopped before the end: too many combinations. Try fewer skills."
+msgstr "La recherche s'est arrêtée avant la fin : trop de combinaisons. Essayez avec moins de talents."
 
 #: src/features/settings/SettingsPage.tsx:36
 #: src/features/settings/SettingsPage.tsx:38
@@ -1462,6 +1749,10 @@ msgstr "Pompette"
 msgid "Tool"
 msgstr "Outil"
 
+#: src/features/builder/BuildResults.tsx:118
+msgid "Total"
+msgstr "Total"
+
 #: src/i18n/labels.ts:11
 msgid "Trade goods"
 msgstr "Marchandises"
@@ -1474,7 +1765,7 @@ msgstr "S'échange contre"
 msgid "Trader"
 msgstr "Marchand"
 
-#: src/app/navigation.ts:46
+#: src/app/navigation.ts:50
 #: src/features/items/ItemDetailPage.tsx:94
 #: src/features/items/ItemDetailPage.tsx:126
 #: src/features/village/TradesPage.tsx:38
@@ -1510,6 +1801,11 @@ msgstr "Projet de fan non officiel, gratuit et non commercial. Monster Hunter, s
 #: src/features/quests/QuestDetailPage.tsx:123
 msgid "Unstable"
 msgstr "Instable"
+
+#. placeholder {0}: defense.max
+#: src/features/builder/BuildResults.tsx:173
+msgid "up to <0>{0}</0>"
+msgstr "jusqu'à <0>{0}</0>"
 
 #: src/features/items/ItemDetailPage.tsx:182
 #: src/features/weapons/WeaponDetailPage.tsx:203
@@ -1550,13 +1846,21 @@ msgstr "Doyen végétal"
 msgid "Veggie Elder, give"
 msgstr "Doyen végétal, donner"
 
-#: src/app/navigation.ts:53
+#: src/features/builder/BuilderPage.tsx:276
+msgid "View"
+msgstr "Affichage"
+
+#: src/app/navigation.ts:57
 msgid "Village"
 msgstr "Village"
 
 #: src/i18n/labels.ts:57
 msgid "Waist"
 msgstr "Taille"
+
+#: src/features/builder/SetSearchPage.tsx:139
+msgid "Wanted skills"
+msgstr "Talents voulus"
 
 #: src/features/monsters/MonsterHitzones.tsx:32
 #: src/i18n/labels.ts:94
@@ -1572,15 +1876,29 @@ msgstr "Rés. eau +"
 msgid "Weaknesses"
 msgstr "Faiblesses"
 
+#: src/features/builder/BuilderPage.tsx:106
+#: src/features/builder/BuilderPage.tsx:106
+#: src/features/builder/BuildResults.tsx:94
 #: src/features/search/kinds.ts:8
 msgid "Weapon"
 msgstr "Arme"
 
+#: src/features/builder/Pickers.tsx:261
+msgid "Weapon name"
+msgstr "Nom de l'arme"
+
+#: src/features/builder/BuilderPage.tsx:126
+#: src/features/builder/SetSearchPage.tsx:172
+#: src/features/builder/SetSearchPage.tsx:175
+msgid "Weapon slots"
+msgstr "Emplacements de l'arme"
+
+#: src/features/builder/Pickers.tsx:266
 #: src/features/weapons/WeaponListPage.tsx:99
 msgid "Weapon type"
 msgstr "Type d'arme"
 
-#: src/app/navigation.ts:38
+#: src/app/navigation.ts:40
 #: src/features/items/ItemDetailPage.tsx:171
 #: src/features/search/kinds.ts:21
 #: src/features/weapons/WeaponListPage.tsx:73
@@ -1613,10 +1931,14 @@ msgstr "Pierre wyverne"
 msgid "Yellow"
 msgstr "Jaune"
 
-#: src/components/ImageViewer.tsx:257
+#: src/features/builder/SetSearchPage.tsx:146
+msgid "Your gear"
+msgstr "Votre équipement"
+
+#: src/components/ImageViewer.tsx:240
 msgid "Zoom in"
 msgstr "Zoomer"
 
-#: src/components/ImageViewer.tsx:249
+#: src/components/ImageViewer.tsx:232
 msgid "Zoom out"
 msgstr "Dézoomer"

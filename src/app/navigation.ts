@@ -6,7 +6,9 @@ import {
   Diamond,
   Flask,
   GearSix,
+  Hammer,
   House,
+  ListMagnifyingGlass,
   MapTrifold,
   MusicNotes,
   Package,
@@ -39,6 +41,8 @@ export const WEAPONS: NavItem = { to: "/weapons", label: msg`Weapons`, icon: Swo
 export const ARMOR: NavItem = { to: "/armor", label: msg`Armor`, icon: Shield };
 export const DECORATIONS: NavItem = { to: "/decorations", label: msg`Decorations`, icon: Diamond };
 export const SKILLS: NavItem = { to: "/skills", label: msg`Skills`, icon: Sparkle };
+export const BUILDER: NavItem = { to: "/builder", label: msg`Set builder`, icon: Hammer };
+export const SET_SEARCH: NavItem = { to: "/set-search", label: msg`Set search`, icon: ListMagnifyingGlass };
 export const QUESTS: NavItem = { to: "/quests", label: msg`Quests`, icon: Scroll };
 export const LOCATIONS: NavItem = { to: "/locations", label: msg`Locations`, icon: MapTrifold };
 export const HORN: NavItem = { to: "/horn", label: msg`Horn melodies`, icon: MusicNotes };
@@ -49,7 +53,7 @@ export const TRADES: NavItem = { to: "/trades", label: msg`Trades`, icon: Arrows
 export const NAV_GROUPS: NavGroup[] = [
   { label: msg`Hunt`, items: [MONSTERS, QUESTS, LOCATIONS] },
   { label: msg`Materials`, items: [ITEMS, COMBINATIONS, TRADES] },
-  { label: msg`Equipment`, items: [WEAPONS, ARMOR, DECORATIONS, SKILLS] },
+  { label: msg`Equipment`, items: [BUILDER, SET_SEARCH, WEAPONS, ARMOR, DECORATIONS, SKILLS] },
   { label: msg`Village`, items: [CANTEEN, HORN] },
 ];
 

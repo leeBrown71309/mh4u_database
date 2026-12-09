@@ -16,6 +16,13 @@ Progressive Web App. It works on phones, tablets and desktops, and keeps working
 - **Quests**: hubs, stars, key and urgent quests, objectives, rewards, prerequisites and unlocks.
 - **Gear**: weapon upgrade trees per class, sharpness, class-specific data (notes, phials, shelling, ammo),
   armor and decorations with their skills, skill pages listing every source of points.
+- **Set builder**: pick a weapon (or just its slots), five armor pieces and your talisman, set decorations,
+  and see the activated skills, the points per piece (Torso Up included), defense and resistances. The build
+  is kept in the link, so it can be shared, and the last one is restored on the next visit.
+- **Set search**: choose the wanted skills, weapon slots, talisman and highest rarity, and get the armor sets
+  with their decorations that activate all of them. The search runs in a web worker
+  (`src/features/builder/set-search.ts`): pieces are reduced to their best trade-offs, and an exact
+  "can the remaining slots still reach the goal" test prunes dead branches; it stops after 20 seconds at most.
 - **Village**: hunting horn melodies by note set, canteen combos, Wyporium and Veggie Elder trades.
 - Filters are kept in the URL, so a filtered list can be shared as a link.
 - Dark and light themes, reduced motion respected, keyboard navigation.
