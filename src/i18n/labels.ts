@@ -161,6 +161,17 @@ export const PHIALS: Record<string, MessageDescriptor> = {
   Dragon: msg`Dragon phial`,
 };
 
+export const KINSECT_TYPES: Record<string, MessageDescriptor> = {
+  Blunt: msg`Blunt kinsect`,
+  Cutting: msg`Cutting kinsect`,
+};
+
+/** Kinsect type alone, for tight rows where an icon already says "kinsect". */
+export const KINSECT_TYPES_SHORT: Record<string, MessageDescriptor> = {
+  Blunt: msg`Blunt`,
+  Cutting: msg`Cutting`,
+};
+
 export const RELOAD_SPEEDS: Record<string, MessageDescriptor> = {
   Fastest: msg`Fastest`,
   Faster: msg`Fast`,

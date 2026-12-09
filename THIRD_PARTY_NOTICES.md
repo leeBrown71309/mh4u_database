@@ -67,8 +67,9 @@ SOFTWARE.
 ## Kiranico
 
 Source: https://kiranico.com/en/mh4u
-Used for: French quest names and objectives, read once from the public quest lists. No license is
-published; the extracted text is limited to quest titles and goals.
+Used for: French quest names and objectives, read once from the public quest lists, and the kinsect
+type and levels of each Insect Glaive, read from the public Insect Glaive page. No license is
+published; the extracted data is limited to quest titles and goals and to these kinsect facts.
 
 ## Fonts and icons
 

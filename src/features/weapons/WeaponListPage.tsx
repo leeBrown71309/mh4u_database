@@ -1,7 +1,7 @@
 import { useDeferredValue, useMemo } from "react";
 import { Link } from "react-router";
 import { useLingui } from "@lingui/react/macro";
-import type { WeaponClass } from "@/data/schema";
+import type { KinsectType, WeaponClass } from "@/data/schema";
 import { useDataset } from "@/data/store";
 import { weaponTrees, type WeaponTreeRow } from "@/data/selectors";
 import { entityHref } from "@/data/links";
@@ -14,16 +14,17 @@ import { GameIcon } from "@/components/GameIcon";
 import { ELEMENT_ICON, RarityBadge, Slots } from "@/components/Badges";
 import { SharpnessBar } from "@/components/SharpnessBar";
 import { useLocaleText } from "@/i18n/useLocaleText";
-import { ELEMENTS, WEAPON_CLASSES, useLabels } from "@/i18n/labels";
+import { ELEMENTS, KINSECT_TYPES, WEAPON_CLASSES, useLabels } from "@/i18n/labels";
 import { matchesQuery } from "@/lib/search";
 import { useDocumentTitle, useUrlState } from "@/lib/hooks";
 import { WEAPON_CLASS_ORDER, weaponIcon } from "./weapon-utils";
-import { WeaponElements, formatAffinity } from "./WeaponStats";
+import { KinsectInfo, WeaponElements, formatAffinity } from "./WeaponStats";
 
 const ROW_HEIGHT = 60;
 /** Indentation per tree level, capped so deep trees stay readable on phones. */
 const INDENT_PX = 14;
 const MAX_INDENT_LEVEL = 8;
+const KINSECT_FILTERS: KinsectType[] = ["Cutting", "Blunt"];
 const ELEMENT_FILTERS = ["Fire", "Water", "Thunder", "Ice", "Dragon", "Poison", "Paralysis", "Sleep", "Blastblight"];
 
 function WeaponRow({ row, showTree }: { row: WeaponTreeRow; showTree: boolean }) {
@@ -39,7 +40,11 @@ function WeaponRow({ row, showTree }: { row: WeaponTreeRow; showTree: boolean })
     >
       <GameIcon path={weaponIcon(weapon.class, weapon.rarity)} size={28} />
       <span className="min-w-0 flex-1">
-        <span className={`block truncate ${weapon.final ? "font-medium" : ""}`}>{tr(weapon.name)}</span>
+        {/* The kinsect sits on the name line: the stats line below is often full on phones. */}
+        <span className="flex items-center gap-2">
+          <span className={`min-w-0 truncate ${weapon.final ? "font-medium" : ""}`}>{tr(weapon.name)}</span>
+          {weapon.kinsect && <KinsectInfo kinsect={weapon.kinsect} compact />}
+        </span>
         <span className="flex items-center gap-x-2.5 truncate text-xs text-muted">
           <span className="tabular font-mono text-fg">{weapon.attack}</span>
           <WeaponElements weapon={weapon} />
@@ -67,25 +72,30 @@ export default function WeaponListPage() {
   const weapons = useDataset("weapons");
   const [weaponClass, setWeaponClass] = useUrlState<WeaponClass>("class", "Great Sword");
   const [element, setElement] = useUrlState("element", "all");
+  const [kinsectParam, setKinsect] = useUrlState("kinsect", "all");
   const [finalOnly, setFinalOnly] = useUrlState<"" | "1">("final", "");
   const [query, setQuery] = useUrlState("q", "");
   const deferredQuery = useDeferredValue(query);
   useDocumentTitle(t`Weapons`);
 
   const rows = useMemo(() => weaponTrees(weapons).get(weaponClass) ?? [], [weapons, weaponClass]);
-  const filtering = element !== "all" || finalOnly === "1" || deferredQuery.trim() !== "";
+  // Only Insect Glaives carry a kinsect: a leftover filter from that class is ignored elsewhere.
+  const isGlaive = weaponClass === "Insect Glaive";
+  const kinsect = isGlaive ? kinsectParam : "all";
+  const filtering = element !== "all" || kinsect !== "all" || finalOnly === "1" || deferredQuery.trim() !== "";
   const visible = useMemo(
     () =>
       rows.filter(
         ({ weapon }) =>
           (finalOnly !== "1" || weapon.final) &&
+          (kinsect === "all" || weapon.kinsect?.type === kinsect) &&
           (element === "all" ||
             weapon.element?.[0] === element ||
             weapon.element2?.[0] === element ||
             weapon.awaken?.[0] === element) &&
           matchesQuery([weapon.name.en, weapon.name.fr], deferredQuery),
       ),
-    [rows, finalOnly, element, deferredQuery],
+    [rows, finalOnly, kinsect, element, deferredQuery],
   );
 
   return (
@@ -119,6 +129,18 @@ export default function WeaponListPage() {
               })),
             ]}
           />
+          {isGlaive && (
+            <Select
+              className="lg:w-52"
+              label={t`Kinsect`}
+              value={kinsect}
+              onChange={setKinsect}
+              options={[
+                { value: "all", label: t`Any kinsect` },
+                ...KINSECT_FILTERS.map((value) => ({ value, label: label(KINSECT_TYPES, value) })),
+              ]}
+            />
+          )}
           <div className="lg:w-56">
             <SearchField value={query} onChange={setQuery} placeholder={t`Filter by name`} />
           </div>

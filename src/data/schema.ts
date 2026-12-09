@@ -172,6 +172,9 @@ export interface Ammo {
   marked: boolean;
 }
 
+/** Attack type of the kinsect an Insect Glaive carries. */
+export type KinsectType = "Blunt" | "Cutting";
+
 export interface Weapon {
   id: number;
   name: LocaleText;
@@ -192,6 +195,8 @@ export interface Weapon {
   hornNotes?: string;
   shelling?: string;
   phial?: string;
+  /** Insect Glaive: kinsect type and the [lowest, highest] kinsect level it reaches */
+  kinsect?: { type: KinsectType; levels: [number, number] };
   charges?: string[];
   coatings?: string[];
   recoil?: string;

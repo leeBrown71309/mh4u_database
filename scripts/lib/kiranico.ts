@@ -71,3 +71,52 @@ export function normalizeName(name: string): string {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "");
 }
+
+/** Kinsect the Insect Glaive carries: its attack type and the levels it can reach. */
+export interface KiranicoGlaive {
+  id: number;
+  parentId: number | null;
+  name: string;
+  kinsectType: "Blunt" | "Cutting";
+  kinsectLevels: [number, number];
+}
+
+const JS_VARS_PREFIX = "window.js_vars = ";
+
+interface KiranicoWeaponJson {
+  id: number;
+  weapon_parent_id: number | null;
+  local_name: string;
+  weaponigtypes?: { local_name: string; pivot: { kinsect_level_min: number; kinsect_level_max: number | null } }[];
+}
+
+/**
+ * Reads the Insect Glaive tree page. Kiranico renders it in the browser from a JSON object embedded
+ * in the page (`window.js_vars = {"weapons": [...]}`), which carries the kinsect type and levels
+ * that the MH4U database lacks.
+ */
+export function parseKiranicoGlaives(html: string): KiranicoGlaive[] {
+  const start = html.indexOf(JS_VARS_PREFIX);
+  if (start < 0) throw new Error("Kiranico Insect Glaive page: no embedded weapon data");
+  const end = html.indexOf("</script>", start);
+  const json = html.slice(start + JS_VARS_PREFIX.length, end).trim().replace(/;$/, "");
+  const weapons = (JSON.parse(json) as { weapons?: KiranicoWeaponJson[] }).weapons ?? [];
+  return weapons
+    .map((weapon) => {
+      const types = weapon.weaponigtypes ?? [];
+      const kinsect = types[0];
+      if (types.length !== 1 || !kinsect) throw new Error(`Kiranico glaive ${weapon.id}: ${types.length} kinsect types`);
+      if (kinsect.local_name !== "Blunt" && kinsect.local_name !== "Cutting") {
+        throw new Error(`Kiranico glaive ${weapon.id}: unknown kinsect type "${kinsect.local_name}"`);
+      }
+      const { kinsect_level_min: min, kinsect_level_max: max } = kinsect.pivot;
+      return {
+        id: weapon.id,
+        parentId: weapon.weapon_parent_id,
+        name: decodeEntities(weapon.local_name),
+        kinsectType: kinsect.local_name,
+        kinsectLevels: [min, max ?? min] as [number, number],
+      } satisfies KiranicoGlaive;
+    })
+    .sort((a, b) => a.id - b.id);
+}
