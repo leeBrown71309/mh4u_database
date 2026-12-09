@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
-import { useLocation, useNavigate, useSearchParams } from "react-router";
+import { useUrlOverlay } from "@/lib/hooks";
 import { useLingui } from "@lingui/react/macro";
 import { ArrowCounterClockwise, MagnifyingGlassMinus, MagnifyingGlassPlus, X } from "@phosphor-icons/react";
 
@@ -18,32 +18,15 @@ interface Transform {
   y: number;
 }
 
-/**
- * Opens a viewer through the URL (`?view=<id>`), so the phone's back button or gesture closes it
- * instead of leaving the page, as users expect from a full-screen view in an installed app.
- */
+/** Opens a viewer through the URL (`?view=<id>`), so the back button closes it. */
 export function useImageViewer(id: string): { isOpen: boolean; open: () => void; close: () => void } {
-  const [params, setParams] = useSearchParams();
-  const location = useLocation();
-  const navigate = useNavigate();
-  const isOpen = params.get(VIEWER_PARAM) === id;
-  const open = useCallback(() => {
-    const next = new URLSearchParams(params);
-    next.set(VIEWER_PARAM, id);
-    setParams(next, { preventScrollReset: true, state: { viewerOpenedInApp: true } });
-  }, [id, params, setParams]);
-  const close = useCallback(() => {
-    // Opened from the page: going back removes the entry we added. Opened from a shared link:
-    // there is no such entry, so drop the parameter instead of leaving the site.
-    if ((location.state as { viewerOpenedInApp?: boolean } | null)?.viewerOpenedInApp) {
-      navigate(-1);
-    } else {
-      const next = new URLSearchParams(params);
-      next.delete(VIEWER_PARAM);
-      setParams(next, { replace: true, preventScrollReset: true });
-    }
-  }, [location.state, navigate, params, setParams]);
-  return { isOpen, open, close };
+  const overlay = useUrlOverlay(VIEWER_PARAM);
+  const { open, close } = overlay;
+  return {
+    isOpen: overlay.value === id,
+    open: useCallback(() => open(id), [open, id]),
+    close: useCallback(() => close(), [close]),
+  };
 }
 
 interface ImageViewerProps {
