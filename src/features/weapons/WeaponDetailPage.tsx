@@ -18,7 +18,7 @@ import { formatNumber } from "@/lib/format";
 import { useDocumentTitle, useRecordVisit, useRouteId } from "@/lib/hooks";
 import { HornNotes } from "@/features/village/HornNotes";
 import { weaponIcon } from "./weapon-utils";
-import { WeaponElements, formatAffinity } from "./WeaponStats";
+import { KinsectInfo, WeaponElements, formatAffinity } from "./WeaponStats";
 
 function Property({ label, children }: { label: string; children: ReactNode }) {
   return (
@@ -29,7 +29,7 @@ function Property({ label, children }: { label: string; children: ReactNode }) {
   );
 }
 
-/** Class-specific data: horn notes, shelling, phial, bow charges, bowgun handling and ammo. */
+/** Class-specific data: horn notes, shelling, phial, kinsect, bow charges, bowgun handling and ammo. */
 function WeaponProperties({ weapon }: { weapon: Weapon }) {
   const { t } = useLingui();
   const label = useLabels();
@@ -48,6 +48,7 @@ function WeaponProperties({ weapon }: { weapon: Weapon }) {
   }
   if (weapon.shelling) properties.push({ label: t`Shelling`, value: weapon.shelling });
   if (weapon.phial) properties.push({ label: t`Phial`, value: label(PHIALS, weapon.phial) });
+  if (weapon.kinsect) properties.push({ label: t`Kinsect`, value: <KinsectInfo kinsect={weapon.kinsect} /> });
   if (weapon.charges) properties.push({ label: t`Charge levels`, value: weapon.charges.join(" · ") });
   if (weapon.coatings) properties.push({ label: t`Coatings`, value: weapon.coatings.join(" · ") });
   if (weapon.recoil) properties.push({ label: isBow ? t`Arc shot` : t`Recoil`, value: weapon.recoil });

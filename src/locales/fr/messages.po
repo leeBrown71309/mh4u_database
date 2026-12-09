@@ -102,7 +102,7 @@ msgstr "Ajouter un talent : attaque, garde..."
 msgid "Add the app to your home screen or desktop: it opens full screen and works offline."
 msgstr "Ajoutez l'application à votre écran d'accueil ou à votre bureau : elle s'ouvre en plein écran et fonctionne hors ligne."
 
-#: src/features/weapons/WeaponDetailPage.tsx:161
+#: src/features/weapons/WeaponDetailPage.tsx:162
 msgid "Affinity"
 msgstr "Affinité"
 
@@ -142,7 +142,7 @@ msgstr "Toutes les pièces"
 msgid "All types"
 msgstr "Tous les types"
 
-#: src/features/weapons/WeaponDetailPage.tsx:73
+#: src/features/weapons/WeaponDetailPage.tsx:74
 #: src/i18n/labels.ts:12
 msgid "Ammo"
 msgstr "Munitions"
@@ -155,20 +155,24 @@ msgstr "Amphibien"
 msgid "Any"
 msgstr "Tous"
 
-#: src/features/weapons/WeaponListPage.tsx:114
+#: src/features/weapons/WeaponListPage.tsx:124
 msgid "Any element"
 msgstr "Tout élément"
+
+#: src/features/weapons/WeaponListPage.tsx:139
+msgid "Any kinsect"
+msgstr "Tous les kinsectes"
 
 #: src/features/armor/ArmorListPage.tsx:103
 #: src/features/builder/SetSearchPage.tsx:190
 msgid "Any rarity"
 msgstr "Toute rareté"
 
-#: src/features/weapons/WeaponDetailPage.tsx:53
+#: src/features/weapons/WeaponDetailPage.tsx:54
 msgid "Arc shot"
 msgstr "Tir en arc"
 
-#: src/i18n/labels.ts:217
+#: src/i18n/labels.ts:228
 msgid "Area {number}"
 msgstr "Zone {number}"
 
@@ -192,15 +196,15 @@ msgstr "Bras"
 
 #: src/features/builder/BuilderPage.tsx:118
 #: src/features/builder/Pickers.tsx:288
-#: src/features/weapons/WeaponDetailPage.tsx:160
+#: src/features/weapons/WeaponDetailPage.tsx:161
 msgid "Attack"
 msgstr "Attaque"
 
-#: src/i18n/labels.ts:183
+#: src/i18n/labels.ts:194
 msgid "Attack up"
 msgstr "Attaque +"
 
-#: src/i18n/labels.ts:167
+#: src/i18n/labels.ts:178
 msgid "Average"
 msgstr "Moyen"
 
@@ -231,6 +235,14 @@ msgstr "Explosion"
 #: src/features/village/HornNotes.tsx:21
 msgid "Blue"
 msgstr "Bleu"
+
+#: src/i18n/labels.ts:171
+msgid "Blunt"
+msgstr "Contondant"
+
+#: src/i18n/labels.ts:165
+msgid "Blunt kinsect"
+msgstr "Kinsecte contondant"
 
 #: src/i18n/labels.ts:14
 msgid "Bone"
@@ -264,7 +276,7 @@ msgstr "Capture d'insectes"
 msgid "Buy price"
 msgstr "Prix d'achat"
 
-#: src/i18n/labels.ts:218
+#: src/i18n/labels.ts:229
 msgid "Camp"
 msgstr "Camp"
 
@@ -294,7 +306,7 @@ msgstr "Limite de transport"
 msgid "Charge Blade"
 msgstr "Volto-hache"
 
-#: src/features/weapons/WeaponDetailPage.tsx:51
+#: src/features/weapons/WeaponDetailPage.tsx:52
 msgid "Charge levels"
 msgstr "Niveaux de charge"
 
@@ -358,7 +370,7 @@ msgstr "Fermer la recherche"
 msgid "Coating"
 msgstr "Enduit"
 
-#: src/features/weapons/WeaponDetailPage.tsx:52
+#: src/features/weapons/WeaponDetailPage.tsx:53
 msgid "Coatings"
 msgstr "Enduits"
 
@@ -403,15 +415,23 @@ msgstr "Fabrication"
 msgid "Cut"
 msgstr "Tranchant"
 
+#: src/i18n/labels.ts:172
+msgid "Cutting"
+msgstr "Tranchant"
+
+#: src/i18n/labels.ts:166
+msgid "Cutting kinsect"
+msgstr "Kinsecte tranchant"
+
 #: src/features/village/HornNotes.tsx:23
 msgid "Cyan"
 msgstr "Cyan"
 
-#: src/i18n/labels.ts:190
+#: src/i18n/labels.ts:201
 msgid "Daily skill"
 msgstr "Talent du jour"
 
-#: src/i18n/labels.ts:181
+#: src/i18n/labels.ts:192
 msgid "Dairy"
 msgstr "Laitage"
 
@@ -472,11 +492,11 @@ msgstr "Défense <0>{0}</0>"
 msgid "Defense and resistances"
 msgstr "Défense et résistances"
 
-#: src/features/weapons/WeaponDetailPage.tsx:164
+#: src/features/weapons/WeaponDetailPage.tsx:165
 msgid "Defense bonus"
 msgstr "Bonus de défense"
 
-#: src/i18n/labels.ts:184
+#: src/i18n/labels.ts:195
 msgid "Defense up"
 msgstr "Défense +"
 
@@ -484,7 +504,7 @@ msgstr "Défense +"
 msgid "Demi Elder"
 msgstr "Semi-ancien"
 
-#: src/features/weapons/WeaponDetailPage.tsx:56
+#: src/features/weapons/WeaponDetailPage.tsx:57
 msgid "Deviation"
 msgstr "Déviation"
 
@@ -505,11 +525,11 @@ msgstr "Dragon"
 msgid "Dragon phial"
 msgstr "Fiole draconique"
 
-#: src/i18n/labels.ts:189
+#: src/i18n/labels.ts:200
 msgid "Dragon res. up"
 msgstr "Rés. dragon +"
 
-#: src/i18n/labels.ts:182
+#: src/i18n/labels.ts:193
 msgid "Drink"
 msgstr "Boisson"
 
@@ -529,8 +549,8 @@ msgstr "Durée"
 msgid "Elder Dragon"
 msgstr "Dragon ancien"
 
-#: src/features/weapons/WeaponDetailPage.tsx:162
-#: src/features/weapons/WeaponListPage.tsx:110
+#: src/features/weapons/WeaponDetailPage.tsx:163
+#: src/features/weapons/WeaponListPage.tsx:120
 msgid "Element"
 msgstr "Élément"
 
@@ -574,11 +594,11 @@ msgstr "Bête à crocs"
 msgid "Fanged Wyvern"
 msgstr "Wyverne à crocs"
 
-#: src/i18n/labels.ts:166
+#: src/i18n/labels.ts:177
 msgid "Fast"
 msgstr "Rapide"
 
-#: src/i18n/labels.ts:165
+#: src/i18n/labels.ts:176
 msgid "Fastest"
 msgstr "Très rapide"
 
@@ -600,7 +620,7 @@ msgstr "Femme"
 msgid "Fewer points"
 msgstr "Moins de points"
 
-#: src/features/weapons/WeaponListPage.tsx:123
+#: src/features/weapons/WeaponListPage.tsx:145
 msgid "Filter by name"
 msgstr "Filtrer par nom"
 
@@ -613,11 +633,11 @@ msgstr "Filtrer les objets"
 msgid "Filter monsters"
 msgstr "Filtrer les monstres"
 
-#: src/features/weapons/WeaponDetailPage.tsx:181
+#: src/features/weapons/WeaponDetailPage.tsx:182
 msgid "Final upgrade"
 msgstr "Amélioration finale"
 
-#: src/features/weapons/WeaponListPage.tsx:126
+#: src/features/weapons/WeaponListPage.tsx:148
 msgid "Final upgrades only"
 msgstr "Améliorations finales seulement"
 
@@ -630,7 +650,7 @@ msgstr "Trouver un set"
 msgid "Fire"
 msgstr "Feu"
 
-#: src/i18n/labels.ts:185
+#: src/i18n/labels.ts:196
 msgid "Fire res. up"
 msgstr "Rés. feu +"
 
@@ -639,7 +659,7 @@ msgid "First"
 msgstr "Seuil initial"
 
 #: src/i18n/labels.ts:22
-#: src/i18n/labels.ts:178
+#: src/i18n/labels.ts:189
 msgid "Fish"
 msgstr "Poisson"
 
@@ -660,11 +680,11 @@ msgid "Flying Wyvern"
 msgstr "Wyverne volante"
 
 #: src/features/items/ItemDetailPage.tsx:182
-#: src/features/weapons/WeaponDetailPage.tsx:197
+#: src/features/weapons/WeaponDetailPage.tsx:198
 msgid "Forge"
 msgstr "Forger"
 
-#: src/features/weapons/WeaponDetailPage.tsx:165
+#: src/features/weapons/WeaponDetailPage.tsx:166
 msgid "Forge cost"
 msgstr "Coût de forge"
 
@@ -672,7 +692,7 @@ msgstr "Coût de forge"
 msgid "French quest names and objectives."
 msgstr "Noms et objectifs des quêtes en français."
 
-#: src/i18n/labels.ts:176
+#: src/i18n/labels.ts:187
 msgid "Fry"
 msgstr "Friture"
 
@@ -708,7 +728,7 @@ msgstr "Genre"
 msgid "Got it"
 msgstr "Compris"
 
-#: src/i18n/labels.ts:179
+#: src/i18n/labels.ts:190
 msgid "Grain"
 msgstr "Céréale"
 
@@ -819,7 +839,7 @@ msgstr "Corne de chasse"
 msgid "Ice"
 msgstr "Glace"
 
-#: src/i18n/labels.ts:188
+#: src/i18n/labels.ts:199
 msgid "Ice res. up"
 msgstr "Rés. glace +"
 
@@ -890,6 +910,11 @@ msgstr "Clés et urgentes seulement"
 #: src/features/quests/QuestDetailPage.tsx:86
 msgid "Key quest"
 msgstr "Quête clé"
+
+#: src/features/weapons/WeaponDetailPage.tsx:51
+#: src/features/weapons/WeaponListPage.tsx:135
+msgid "Kinsect"
+msgstr "Kinsecte"
 
 #: src/i18n/labels.ts:43
 msgid "Lance"
@@ -964,6 +989,14 @@ msgstr "Épée longue"
 msgid "Low Rank"
 msgstr "Rang inférieur"
 
+#: src/features/weapons/WeaponStats.tsx:41
+msgid "Lv {levels}"
+msgstr "Niv. {levels}"
+
+#: src/features/weapons/WeaponStats.tsx:55
+msgid "Lv <0>{levels}</0>"
+msgstr "Niv. <0>{levels}</0>"
+
 #: src/i18n/labels.ts:147
 msgid "Lynian"
 msgstr "Lynien"
@@ -996,13 +1029,13 @@ msgstr "Homme"
 msgid "Map of {0}"
 msgstr "Carte : {0}"
 
-#: src/features/weapons/WeaponDetailPage.tsx:80
+#: src/features/weapons/WeaponDetailPage.tsx:81
 msgid "Marked with * in the source data"
 msgstr "Marqué d'un * dans les données sources"
 
 #: src/app/navigation.ts:55
 #: src/features/armor/ArmorDetailPage.tsx:78
-#: src/features/weapons/WeaponDetailPage.tsx:193
+#: src/features/weapons/WeaponDetailPage.tsx:194
 msgid "Materials"
 msgstr "Matériaux"
 
@@ -1020,7 +1053,7 @@ msgstr "Bonus du repas"
 
 #: src/features/monsters/MonsterWeaknesses.tsx:23
 #: src/i18n/labels.ts:24
-#: src/i18n/labels.ts:177
+#: src/i18n/labels.ts:188
 msgid "Meat"
 msgstr "Viande"
 
@@ -1101,7 +1134,7 @@ msgstr "Nom ou talent"
 msgid "Nectar"
 msgstr "Nectar"
 
-#: src/features/weapons/WeaponStats.tsx:15
+#: src/features/weapons/WeaponStats.tsx:17
 msgid "Needs the Awaken skill"
 msgstr "Nécessite le talent Éveil"
 
@@ -1173,7 +1206,7 @@ msgstr "Aucune source ni utilisation enregistrée pour cet objet."
 msgid "No trade matches this filter."
 msgstr "Aucun échange ne correspond à ce filtre."
 
-#: src/features/weapons/WeaponListPage.tsx:132
+#: src/features/weapons/WeaponListPage.tsx:154
 msgid "No weapon matches this filter."
 msgstr "Aucune arme ne correspond à ce filtre."
 
@@ -1299,7 +1332,7 @@ msgstr "Fiole de puissance"
 msgid "Price"
 msgstr "Prix"
 
-#: src/features/weapons/WeaponDetailPage.tsx:61
+#: src/features/weapons/WeaponDetailPage.tsx:62
 msgid "Properties"
 msgstr "Caractéristiques"
 
@@ -1329,7 +1362,7 @@ msgstr "Quêtes"
 msgid "Rank"
 msgstr "Rang"
 
-#: src/features/weapons/WeaponDetailPage.tsx:55
+#: src/features/weapons/WeaponDetailPage.tsx:56
 msgid "Rapid fire"
 msgstr "Tir rapide"
 
@@ -1365,7 +1398,7 @@ msgstr "Recette"
 msgid "Recipes"
 msgstr "Recettes"
 
-#: src/features/weapons/WeaponDetailPage.tsx:53
+#: src/features/weapons/WeaponDetailPage.tsx:54
 msgid "Recoil"
 msgstr "Recul"
 
@@ -1374,7 +1407,7 @@ msgid "Red"
 msgstr "Rouge"
 
 #: src/app/RouteError.tsx:29
-#: src/features/weapons/WeaponDetailPage.tsx:54
+#: src/features/weapons/WeaponDetailPage.tsx:55
 msgid "Reload"
 msgstr "Rechargement"
 
@@ -1415,7 +1448,7 @@ msgstr "Récompenses"
 msgid "Sac / Fluid"
 msgstr "Poche / Fluide"
 
-#: src/i18n/labels.ts:173
+#: src/i18n/labels.ts:184
 msgid "Sauté"
 msgstr "Sauté"
 
@@ -1443,7 +1476,7 @@ msgstr "Rechercher dans la base"
 msgid "Searching... {0} sets found"
 msgstr "Recherche... {0} sets trouvés"
 
-#: src/i18n/labels.ts:219
+#: src/i18n/labels.ts:230
 msgid "Secret area"
 msgstr "Zone secrète"
 
@@ -1573,7 +1606,7 @@ msgstr "Emplacement"
 #: src/features/armor/ArmorDetailPage.tsx:46
 #: src/features/builder/GearCard.tsx:220
 #: src/features/decorations/DecorationListPage.tsx:72
-#: src/features/weapons/WeaponDetailPage.tsx:163
+#: src/features/weapons/WeaponDetailPage.tsx:164
 msgid "Slots"
 msgstr "Emplacements"
 
@@ -1581,11 +1614,11 @@ msgstr "Emplacements"
 msgid "Slots used"
 msgstr "Emplacements requis"
 
-#: src/i18n/labels.ts:168
+#: src/i18n/labels.ts:179
 msgid "Slow"
 msgstr "Lent"
 
-#: src/i18n/labels.ts:169
+#: src/i18n/labels.ts:180
 msgid "Slowest"
 msgstr "Très lent"
 
@@ -1609,7 +1642,7 @@ msgstr "Un problème est survenu au chargement de cette page."
 msgid "Sonic Bomb"
 msgstr "Bombe sonique"
 
-#: src/features/weapons/WeaponDetailPage.tsx:57
+#: src/features/weapons/WeaponDetailPage.tsx:58
 msgid "Special ammo"
 msgstr "Munitions spéciales"
 
@@ -1631,11 +1664,11 @@ msgstr "Statuts"
 msgid "Status thresholds"
 msgstr "Seuils des statuts"
 
-#: src/i18n/labels.ts:175
+#: src/i18n/labels.ts:186
 msgid "Steam"
 msgstr "Vapeur"
 
-#: src/i18n/labels.ts:174
+#: src/i18n/labels.ts:185
 msgid "Stew"
 msgstr "Ragoût"
 
@@ -1733,7 +1766,7 @@ msgstr "Impossible de charger cette page"
 msgid "Thunder"
 msgstr "Foudre"
 
-#: src/i18n/labels.ts:187
+#: src/i18n/labels.ts:198
 msgid "Thunder res. up"
 msgstr "Rés. foudre +"
 
@@ -1741,7 +1774,7 @@ msgstr "Rés. foudre +"
 msgid "Time limit"
 msgstr "Temps limite"
 
-#: src/i18n/labels.ts:191
+#: src/i18n/labels.ts:202
 msgid "Tipsy"
 msgstr "Pompette"
 
@@ -1808,19 +1841,19 @@ msgid "up to <0>{0}</0>"
 msgstr "jusqu'à <0>{0}</0>"
 
 #: src/features/items/ItemDetailPage.tsx:182
-#: src/features/weapons/WeaponDetailPage.tsx:203
+#: src/features/weapons/WeaponDetailPage.tsx:204
 msgid "Upgrade"
 msgstr "Améliorer"
 
-#: src/features/weapons/WeaponDetailPage.tsx:166
+#: src/features/weapons/WeaponDetailPage.tsx:167
 msgid "Upgrade cost"
 msgstr "Coût d'amélioration"
 
-#: src/features/weapons/WeaponDetailPage.tsx:130
+#: src/features/weapons/WeaponDetailPage.tsx:131
 msgid "Upgrade path"
 msgstr "Arbre d'amélioration"
 
-#: src/features/weapons/WeaponDetailPage.tsx:137
+#: src/features/weapons/WeaponDetailPage.tsx:138
 msgid "Upgrades into"
 msgstr "S'améliore en"
 
@@ -1833,7 +1866,7 @@ msgstr "Urgente"
 msgid "Urgent quest"
 msgstr "Quête urgente"
 
-#: src/i18n/labels.ts:180
+#: src/i18n/labels.ts:191
 msgid "Vegetable"
 msgstr "Légume"
 
@@ -1867,7 +1900,7 @@ msgstr "Talents voulus"
 msgid "Water"
 msgstr "Eau"
 
-#: src/i18n/labels.ts:186
+#: src/i18n/labels.ts:197
 msgid "Water res. up"
 msgstr "Rés. eau +"
 
@@ -1894,15 +1927,15 @@ msgid "Weapon slots"
 msgstr "Emplacements de l'arme"
 
 #: src/features/builder/Pickers.tsx:266
-#: src/features/weapons/WeaponListPage.tsx:99
+#: src/features/weapons/WeaponListPage.tsx:109
 msgid "Weapon type"
 msgstr "Type d'arme"
 
 #: src/app/navigation.ts:40
 #: src/features/items/ItemDetailPage.tsx:171
 #: src/features/search/kinds.ts:21
-#: src/features/weapons/WeaponListPage.tsx:73
-#: src/features/weapons/WeaponListPage.tsx:93
+#: src/features/weapons/WeaponListPage.tsx:79
+#: src/features/weapons/WeaponListPage.tsx:103
 msgid "Weapons"
 msgstr "Armes"
 

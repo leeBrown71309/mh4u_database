@@ -1,16 +1,21 @@
 /**
- * Fills the one gap of the MH4U database in French: quest names and objectives.
+ * Fills two gaps of the MH4U database: French quest names and objectives, and the kinsect type and
+ * levels of the Insect Glaives.
  *
  * Kiranico publishes the same quest lists in English and French, in the same order. We download
  * the 6 list pages once (cached in `sources/kiranico/`, polite delay between requests), pair the
  * EN and FR rows by position, then match the EN row to the database quest by hub, stars and name.
  * Output: `sources/kiranico-quests-fr.json`, keyed by database quest id.
+ *
+ * The Insect Glaive tree page embeds its data as JSON; the glaives are paired with the database ones
+ * by position and checked on tree shape and name. Output: `sources/kiranico-kinsects.json`, keyed by
+ * database weapon id.
  */
 import { Database } from "bun:sqlite";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { SOURCES_DIR, sleep } from "./lib/util.ts";
-import { parseKiranicoQuestRows, normalizeName } from "./lib/kiranico.ts";
+import { normalizeName, parseKiranicoGlaives, parseKiranicoQuestRows } from "./lib/kiranico.ts";
 
 const CACHE_DIR = join(SOURCES_DIR, "kiranico");
 const REQUEST_DELAY_MS = 1500;
@@ -81,3 +86,42 @@ for (const page of PAGES) {
 
 writeFileSync(join(SOURCES_DIR, "kiranico-quests-fr.json"), JSON.stringify(result, null, 1));
 console.log(`French quests: ${Object.keys(result).length}/${quests.length} translated, ${unmatched} without a French name`);
+
+// ---------------------------------------------------------------- kinsects of the Insect Glaives
+
+interface DbGlaive {
+  _id: number;
+  parent_id: number;
+  name: string;
+}
+
+const glaives = db
+  .query<DbGlaive, []>(
+    `select w._id, w.parent_id, i.name from weapons w join items i on i._id = w._id
+     where w.wtype = 'Insect Glaive' order by w._id`,
+  )
+  .all();
+const kiranicoGlaives = parseKiranicoGlaives(await getPage("/en/mh4u/weapon/insectglaive", "insect-glaive-en.html"));
+if (kiranicoGlaives.length !== glaives.length) {
+  throw new Error(`Insect Glaives: ${glaives.length} in the database, ${kiranicoGlaives.length} on Kiranico`);
+}
+
+// Both sources list the glaives in the same id order: pair them by position, then check that the
+// upgrade trees have the same shape and that names agree (Kiranico names its 2 Japanese-only DLC
+// glaives "dummyN", so a dummy name is accepted).
+const dbIndex = new Map(glaives.map((glaive, index) => [glaive._id, index]));
+const kiranicoIndex = new Map(kiranicoGlaives.map((glaive, index) => [glaive.id, index]));
+const kinsects: Record<number, { type: "Blunt" | "Cutting"; levels: [number, number] }> = {};
+glaives.forEach((glaive, index) => {
+  const source = kiranicoGlaives[index]!;
+  const parentIndex = glaive.parent_id > 0 ? dbIndex.get(glaive.parent_id) : undefined;
+  const sourceParentIndex = source.parentId ? kiranicoIndex.get(source.parentId) : undefined;
+  const sameName = /^dummy\d+$/.test(source.name) || normalizeName(source.name) === normalizeName(glaive.name);
+  if (parentIndex !== sourceParentIndex || !sameName) {
+    throw new Error(`Glaive #${glaive._id} "${glaive.name}" does not match Kiranico #${source.id} "${source.name}"`);
+  }
+  kinsects[glaive._id] = { type: source.kinsectType, levels: source.kinsectLevels };
+});
+
+writeFileSync(join(SOURCES_DIR, "kiranico-kinsects.json"), JSON.stringify(kinsects, null, 1));
+console.log(`Kinsects: ${Object.keys(kinsects).length}/${glaives.length} Insect Glaives`);

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { decodeEntities, normalizeName, parseKiranicoQuestRows } from "./kiranico.ts";
+import { decodeEntities, normalizeName, parseKiranicoGlaives, parseKiranicoQuestRows } from "./kiranico.ts";
 
 describe("decodeEntities", () => {
   it("decodes named, accented and numeric entities", () => {
@@ -48,5 +48,29 @@ describe("parseKiranicoQuestRows", () => {
 
   it("returns nothing for an unrelated page", () => {
     expect(parseKiranicoQuestRows("<html><body>Maintenance</body></html>")).toEqual([]);
+  });
+});
+
+describe("parseKiranicoGlaives", () => {
+  const glaive = (id: number, parent: number | null, name: string, type: string, min: number, max: number | null) => ({
+    id,
+    weapon_parent_id: parent,
+    local_name: name,
+    weaponigtypes: [{ id: 1, local_name: type, pivot: { kinsect_level_min: min, kinsect_level_max: max } }],
+  });
+  const page = (weapons: unknown[]) =>
+    `<html><script>window.js_vars = ${JSON.stringify({ weapons })};</script><div>tree</div></html>`;
+
+  it("reads the kinsect type and levels, sorted by id", () => {
+    const html = page([glaive(11, 10, "Bone Staff+", "Blunt", 2, 3), glaive(10, null, "Bone Staff", "Blunt", 1, null)]);
+    expect(parseKiranicoGlaives(html)).toEqual([
+      { id: 10, parentId: null, name: "Bone Staff", kinsectType: "Blunt", kinsectLevels: [1, 1] },
+      { id: 11, parentId: 10, name: "Bone Staff+", kinsectType: "Blunt", kinsectLevels: [2, 3] },
+    ]);
+  });
+
+  it("refuses a page without data or with an unknown kinsect type", () => {
+    expect(() => parseKiranicoGlaives("<html></html>")).toThrow(/no embedded weapon data/);
+    expect(() => parseKiranicoGlaives(page([glaive(1, null, "X", "Shiny", 1, null)]))).toThrow(/unknown kinsect type/);
   });
 });

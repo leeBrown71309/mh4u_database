@@ -477,6 +477,15 @@ FR = {
         "La recherche s'est arrêtée avant la fin : trop de combinaisons. Essayez avec moins de talents.",
     "Wanted skills": "Talents voulus",
     "Back to top": "Revenir en haut",
+    # Kinsects
+    "Kinsect": "Kinsecte",
+    "Any kinsect": "Tous les kinsectes",
+    "Blunt kinsect": "Kinsecte contondant",
+    "Cutting kinsect": "Kinsecte tranchant",
+    "Lv {levels}": "Niv. {levels}",
+    "Lv <0>{levels}</0>": "Niv. <0>{levels}</0>",
+    "Blunt": "Contondant",
+    "Cutting": "Tranchant",
     "Your gear": "Votre équipement",
 }
 

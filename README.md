@@ -14,7 +14,7 @@ Progressive Web App. It works on phones, tablets and desktops, and keeps working
 - **Items**: where to get them (monsters, gathering, quest rewards, combining, trades) and what they are used for
   (combining, weapons, armor, decorations).
 - **Quests**: hubs, stars, key and urgent quests, objectives, rewards, prerequisites and unlocks.
-- **Gear**: weapon upgrade trees per class, sharpness, class-specific data (notes, phials, shelling, ammo),
+- **Gear**: weapon upgrade trees per class, sharpness, class-specific data (notes, phials, shelling, kinsect, ammo),
   armor and decorations with their skills, skill pages listing every source of points.
 - **Set builder**: pick a weapon (or just its slots), five armor pieces and your talisman, set decorations,
   and see the activated skills, the points per piece (Torso Up included), defense and resistances. The build
@@ -64,7 +64,8 @@ which runs, in order:
    and checks its SHA-256; downloads monster-hunter-DB at a pinned commit. Everything goes to `sources/`
    (git-ignored).
 2. `data:kiranico`: reads the English and French quest lists from Kiranico (cached, rate-limited) and aligns
-   them with the database quests to get French quest names and goals.
+   them with the database quests to get French quest names and goals. Also reads the kinsect type and levels
+   of the Insect Glaives, which the database lacks.
 3. `data:build`: turns the SQLite database into compact JSON files (`public/data/`), with integrity checks.
    French text is stored only when it differs from English.
 4. `data:images`: converts the icons to WebP (64 px for items and gear, 128 px for monsters, 1000 px for maps)
@@ -115,7 +116,7 @@ src/
   (DavianCorp / Gathering Hall Studios, MIT): game data and icons.
 - [monster-hunter-DB](https://github.com/CrimsonNynja/monster-hunter-DB) (CrimsonNynja, MIT): monster species,
   notes and danger.
-- [Kiranico](https://kiranico.com/en/mh4u): French quest names and objectives.
+- [Kiranico](https://kiranico.com/en/mh4u): French quest names and objectives, Insect Glaive kinsects.
 - [Geist](https://vercel.com/font) (SIL OFL 1.1) and [Phosphor Icons](https://phosphoricons.com/) (MIT).
 
 Full license texts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

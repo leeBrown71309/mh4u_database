@@ -211,6 +211,12 @@ const optionalCost = (value: Field): number | undefined => {
   return Number.isFinite(parsed) ? parsed : undefined;
 };
 
+const kinsectsPath = join(SOURCES_DIR, "kiranico-kinsects.json");
+const kinsects: Record<string, NonNullable<Weapon["kinsect"]>> = existsSync(kinsectsPath)
+  ? JSON.parse(readFileSync(kinsectsPath, "utf8"))
+  : {};
+if (!existsSync(kinsectsPath)) warn("No kinsect data: run `bun run data:kiranico` first");
+
 const weapons: Weapon[] = all("select * from weapons order by _id").map((row) => {
   const id = num(row._id);
   const item = itemById.get(id)!;
@@ -229,6 +235,7 @@ const weapons: Weapon[] = all("select * from weapons order by _id").map((row) =>
     hornNotes: blank(str(row.horn_notes)),
     shelling: blank(str(row.shelling_type)),
     phial: blank(str(row.phial)),
+    kinsect: kinsects[id],
     charges: parseList(str(row.charges)),
     coatings: parseList(str(row.coatings)),
     recoil: blank(str(row.recoil)),
@@ -541,6 +548,7 @@ const check = (ok: boolean, message: string) => {
 
 for (const w of weapons) {
   check(w.parent === null || knownWeapons.has(w.parent), `weapon ${w.id}: unknown parent ${w.parent}`);
+  check((w.class === "Insect Glaive") === (w.kinsect !== undefined), `weapon ${w.id}: kinsect data on the wrong weapons`);
   for (const [itemId] of [...w.create, ...w.improve]) check(knownItems.has(itemId), `weapon ${w.id}: unknown item ${itemId}`);
 }
 for (const a of armor) {
