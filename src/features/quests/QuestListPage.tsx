@@ -7,10 +7,11 @@ import { ChipGroup, SearchField, Segmented, Toggle } from "@/components/Controls
 import { EmptyState } from "@/components/States";
 import { QUEST_HUBS, useLabels } from "@/i18n/labels";
 import { matchesQuery } from "@/lib/search";
-import { useDocumentTitle, useUrlState } from "@/lib/hooks";
+import { useDocumentTitle, useSetUrlParams, useUrlState } from "@/lib/hooks";
 import { QuestRow } from "./QuestRow";
 
 const HUBS: QuestHub[] = ["Caravan", "Guild", "Event", "Arena"];
+const DEFAULT_HUB: QuestHub = "Caravan";
 
 /** Placeholder entries of the source database have no name in any language. */
 function isListed(quest: Quest): boolean {
@@ -27,7 +28,8 @@ export default function QuestListPage() {
   const { t } = useLingui();
   const label = useLabels();
   const quests = useDataset("quests");
-  const [hub, setHub] = useUrlState<QuestHub>("hub", "Caravan");
+  const [hub] = useUrlState<QuestHub>("hub", DEFAULT_HUB);
+  const setUrlParams = useSetUrlParams();
   const [stars, setStars] = useUrlState("stars", "all");
   const [keyOnly, setKeyOnly] = useUrlState<"" | "1">("key", "");
   const [query, setQuery] = useUrlState("q", "");
@@ -67,10 +69,8 @@ export default function QuestListPage() {
               <Segmented
                 label={t`Hub`}
                 value={hub}
-                onChange={(next) => {
-                  setHub(next);
-                  setStars("all");
-                }}
+                // One navigation for both: the star levels of the previous hub may not exist in the new one.
+                onChange={(next) => setUrlParams({ hub: next === DEFAULT_HUB ? null : next, stars: null })}
                 options={HUBS.map((value) => ({
                   value,
                   label: label(QUEST_HUBS, value),

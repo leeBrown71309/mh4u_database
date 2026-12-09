@@ -22,10 +22,14 @@ function SkillTreeRow({ tree }: { tree: SkillTree }) {
       >
         <span className="font-medium">{tr(tree.name)}</span>
         {positive.length > 0 && (
-          <span className="mt-0.5 flex flex-wrap gap-x-3 text-xs text-muted">
+          <span className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted">
             {positive.map((skill) => (
-              <span key={skill.points}>
-                {tr(skill.name)} <span className="tabular font-mono text-faint">{skill.points}</span>
+              <span key={skill.points} className="inline-flex items-center gap-1">
+                {tr(skill.name)}
+                {/* The activation threshold is what players compare between trees: make it stand out. */}
+                <span className="tabular rounded bg-good/12 px-1 py-px font-mono font-semibold text-good">
+                  {skill.points}
+                </span>
               </span>
             ))}
           </span>
